@@ -1,0 +1,359 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin CMS Multi-Mitra — Kibarnesia Holding Company</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="cf1882368e9a545b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#C8102E',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#A10B23',
+        'on-primary-hover': '#FFFFFF',
+        'primary-tint': '#FDF2F4',
+        'on-primary-tint': '#9B0A22',
+        'surface': '#FFFFFF',
+        'on-surface': '#121214',
+        'surface-paper': '#F7F5F2',
+        'on-surface-paper': '#121214',
+        'editorial-dark': '#160B0D',
+        'on-editorial-dark': '#F9F8F6',
+        'accent-on-dark': '#FF6B7F',
+        'ink-secondary': '#4A4A52',
+        'ink-muted': '#666670',
+        'outline': '#E3E3E6',
+        'outline-dark': '#362024',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '64px', letterSpacing: '-2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-accent': ['64px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-accent-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-1px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-index': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'panel-reveal': '320ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'panel-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'panel-reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface-paper text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+
+  <div class="min-h-screen flex flex-col lg:flex-row bg-surface-paper">
+
+    <!-- Persistent Admin Sidebar (Swiss Editorial Dark #160B0D) -->
+    <aside class="lg:w-64 shrink-0 bg-editorial-dark text-on-editorial-dark border-b lg:border-b-0 lg:border-r border-outline-dark flex flex-col justify-between">
+      <div class="p-6 flex flex-col gap-8">
+        <div class="flex items-center gap-3 pb-5 border-b border-outline-dark">
+          <div class="w-8 h-8 rounded-xs bg-primary text-on-primary flex items-center justify-center font-headline text-label-lg">
+            <span data-design-text-token="label-lg">K</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-label-lg text-on-editorial-dark leading-none" data-design-text-token="label-lg">KIBARNESIA CMS</span>
+            <span class="font-mono text-mono-index text-accent-on-dark uppercase leading-none mt-1" data-design-text-token="mono-index">HOLDING ENTERPRISE</span>
+          </div>
+        </div>
+
+        <nav aria-label="Navigasi Admin CMS" class="hidden lg:flex flex-col gap-1.5">
+          <a href="#ringkasan" class="min-h-11 px-3 py-2 rounded-xs bg-on-editorial-dark/10 text-on-editorial-dark font-headline text-label-lg flex items-center gap-3">
+            <span class="material-symbols-outlined text-[18px] text-accent-on-dark" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg">Ringkasan &amp; Sistem</span>
+          </a>
+          <a href="#leads-crm" class="min-h-11 px-3 py-2 rounded-xs text-on-editorial-dark/75 hover:text-on-editorial-dark hover:bg-on-editorial-dark/5 font-headline text-label-lg flex items-center gap-3 transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">inbox</span>
+            <span data-design-text-token="label-lg">Pipeline Leads B2B</span>
+          </a>
+          <a href="#ekosistem" class="min-h-11 px-3 py-2 rounded-xs text-on-editorial-dark/75 hover:text-on-editorial-dark hover:bg-on-editorial-dark/5 font-headline text-label-lg flex items-center gap-3 transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">hub</span>
+            <span data-design-text-token="label-lg">4 Pilar &amp; 7 Mitra</span>
+          </a>
+          <a href="#sertifikat" class="min-h-11 px-3 py-2 rounded-xs text-on-editorial-dark/75 hover:text-on-editorial-dark hover:bg-on-editorial-dark/5 font-headline text-label-lg flex items-center gap-3 transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">verified_user</span>
+            <span data-design-text-token="label-lg">E-Sertifikat &amp; Excel</span>
+          </a>
+          <a href="#audit" class="min-h-11 px-3 py-2 rounded-xs text-on-editorial-dark/75 hover:text-on-editorial-dark hover:bg-on-editorial-dark/5 font-headline text-label-lg flex items-center gap-3 transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">history</span>
+            <span data-design-text-token="label-lg">Audit Log &amp; User</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="hidden lg:flex p-6 border-t border-outline-dark flex-col gap-2">
+        <span class="font-mono text-mono-index text-on-editorial-dark/60 uppercase" data-design-text-token="mono-index">AKSES AKTIF (RBAC)</span>
+        <span id="cms-role-label" class="font-headline text-label-lg text-on-editorial-dark" data-design-text-token="label-lg">super_admin · Holding HQ</span>
+        <span class="font-body text-label-sm text-on-editorial-dark/70" data-design-text-token="label-sm">Isolasi partner_id aktif di server</span>
+      </div>
+    </aside>
+
+    <!-- Main Admin Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Top Admin Header -->
+      <header class="bg-surface border-b border-outline px-6 lg:px-8 min-h-20 py-4 flex flex-wrap items-center justify-between gap-4">
+        <div class="flex flex-col">
+          <h1 class="font-headline text-title-lg text-on-surface">Pusat Kendali Ekosistem &amp; CRM</h1>
+          <span class="font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">ENDPOINT: /ADMIN · AUDIT LOG AKTIF</span>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <label class="hidden sm:flex items-center gap-2">
+            <span class="font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">SIMULASI ROLE:</span>
+            <select id="role-switcher" class="min-h-11 pl-3 pr-9 py-1.5 rounded-sm bg-surface border border-outline font-mono text-mono-index text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+              <option value="super_admin">super_admin (Holding HQ)</option>
+              <option value="branch_admin">branch_admin (Mitra #01)</option>
+            </select>
+          </label>
+          <button type="button" id="export-csv-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 min-h-11 px-4 py-2 rounded-sm bg-primary text-on-primary hover:bg-primary-hover transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+            <span class="font-headline text-label-lg whitespace-nowrap" data-design-text-token="label-lg">Ekspor CSV Leads</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="flex-1 p-6 lg:p-8 flex flex-col gap-8">
+
+        <!-- 1. System Status & Key Operational Metrics -->
+        <section id="ringkasan" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+          <div class="bg-surface border border-outline rounded p-5 flex flex-col gap-1.5">
+            <span class="font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">PROSPEK B2B AKTIF</span>
+            <span class="font-mono text-headline-md text-on-surface tabular-nums" data-design-text-token="headline-md">14</span>
+            <span class="font-body text-label-sm text-ink-secondary" data-design-text-token="label-sm">RFP Estimator &amp; Unduh Profil</span>
+          </div>
+
+          <div class="bg-surface border border-outline rounded p-5 flex flex-col gap-1.5">
+            <span class="font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">MITRA TERPUBLIKASI</span>
+            <span class="font-mono text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">01 / 07</span>
+            <span class="font-body text-label-sm text-ink-secondary" data-design-text-token="label-sm">6 slot draft CMS</span>
+          </div>
+
+          <div class="bg-surface border border-outline rounded p-5 flex flex-col gap-1.5">
+            <span class="font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">DATABASE NEON</span>
+            <span class="font-mono text-headline-md text-on-surface tabular-nums" data-design-text-token="headline-md">42 MB</span>
+            <span class="font-body text-label-sm text-success" data-design-text-token="label-sm">Sehat (4.2% kuota 1 GB)</span>
+          </div>
+
+          <div class="bg-surface border border-outline rounded p-5 flex flex-col gap-1.5">
+            <span class="font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">BACKUP TERENKRIPSI S3</span>
+            <span class="font-mono text-headline-md text-on-surface tabular-nums" data-design-text-token="headline-md">2 Hari</span>
+            <span class="font-body text-label-sm text-success" data-design-text-token="label-sm">pg_dump PG17 + age aktif</span>
+          </div>
+        </section>
+
+        <!-- 2. CRM Pipeline Leads Table -->
+        <section id="leads-crm" class="bg-surface border border-outline rounded overflow-hidden flex flex-col">
+          <div class="p-6 border-b border-outline flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="flex flex-col gap-1">
+              <span class="font-mono text-mono-index text-primary uppercase" data-design-text-token="mono-index">CRM PIPELINE TERISOLASI</span>
+              <h2 class="font-headline text-title-lg text-on-surface">Daftar Prospek B2B &amp; Pengajuan RFP</h2>
+            </div>
+            <span id="csv-notice" class="hidden font-mono text-mono-index text-success uppercase" data-design-text-token="mono-index">CSV AMAN OWASP SIAP DIUNDUH</span>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-surface-paper border-b border-outline">
+                  <th class="px-6 py-3.5 font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">Instansi / Klien</th>
+                  <th class="px-6 py-3.5 font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">Pilar &amp; Mitra</th>
+                  <th class="px-6 py-3.5 font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">Peserta</th>
+                  <th class="px-6 py-3.5 font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">Status Pipeline</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-outline">
+                <tr class="hover:bg-surface-paper/60">
+                  <td class="px-6 py-4">
+                    <div class="flex flex-col">
+                      <span class="font-headline text-label-lg text-on-surface" data-design-text-token="label-lg">PT XLSMART Telecom Sejahtera Tbk</span>
+                      <span class="font-body text-label-sm text-ink-muted" data-design-text-token="label-sm">Program CSR Teman Pintar Indonesia</span>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4">
+                    <div class="flex flex-col">
+                      <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Kibar Consulting</span>
+                      <span class="font-mono text-mono-index text-ink-muted" data-design-text-token="mono-index">Pontianak HQ</span>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4 font-mono text-body-md text-on-surface tabular-nums" data-design-text-token="body-md">120</td>
+                  <td class="px-6 py-4">
+                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-xs bg-primary-tint text-on-primary-tint font-mono text-mono-index uppercase" data-design-text-token="mono-index">DEAL</span>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-surface-paper/60">
+                  <td class="px-6 py-4">
+                    <div class="flex flex-col">
+                      <span class="font-headline text-label-lg text-on-surface" data-design-text-token="label-lg">Kantor Imigrasi Kelas I TPI Pontianak</span>
+                      <span class="font-body text-label-sm text-ink-muted" data-design-text-token="label-sm">Pelatihan Komunikasi Empatik Petugas</span>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4">
+                    <div class="flex flex-col">
+                      <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Kibar Training Center</span>
+                      <span class="font-mono text-mono-index text-ink-muted" data-design-text-token="mono-index">Pontianak HQ</span>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4 font-mono text-body-md text-on-surface tabular-nums" data-design-text-token="body-md">45</td>
+                  <td class="px-6 py-4">
+                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-xs bg-surface-paper border border-outline text-on-surface font-mono text-mono-index uppercase" data-design-text-token="mono-index">PROPOSAL</span>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-surface-paper/60">
+                  <td class="px-6 py-4">
+                    <div class="flex flex-col">
+                      <span class="font-headline text-label-lg text-on-surface" data-design-text-token="label-lg">Universitas Tanjungpura (UNTAN)</span>
+                      <span class="font-body text-label-sm text-ink-muted" data-design-text-token="label-sm">Holistic Quotient Training Beasiswa</span>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4">
+                    <div class="flex flex-col">
+                      <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Kibar Academy</span>
+                      <span class="font-mono text-mono-index text-ink-muted" data-design-text-token="mono-index">Pontianak HQ</span>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4 font-mono text-body-md text-on-surface tabular-nums" data-design-text-token="body-md">80</td>
+                  <td class="px-6 py-4">
+                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-xs bg-surface-paper border border-outline text-ink-secondary font-mono text-mono-index uppercase" data-design-text-token="mono-index">DIHUBUNGI</span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 3. E-Sertifikat & Audit Log Row -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <div id="sertifikat" class="lg:col-span-5 bg-surface border border-outline rounded p-6 flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-1.5">
+              <span class="font-mono text-mono-index text-primary uppercase" data-design-text-token="mono-index">MANAJEMEN E-SERTIFIKAT</span>
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Impor Massal Excel (.xlsx)</h3>
+              <p class="font-body text-body-md text-ink-secondary" data-design-text-token="body-md">
+                Unggah data penerima sertifikat hingga 500 baris valid dengan pratinjau dry-run sebelum penerbitan kode 128-bit.
+              </p>
+            </div>
+            <div class="pt-3 border-t border-outline flex items-center justify-between gap-4">
+              <span class="font-mono text-mono-index text-ink-muted" data-design-text-token="mono-index">MAKS 2 MB · DRY-RUN</span>
+              <button type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center min-h-11 px-4 py-2 rounded-sm bg-surface text-on-surface border border-outline hover:border-on-surface font-headline text-label-lg whitespace-nowrap">
+                <span>Pilih File Excel</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="audit" class="lg:col-span-7 bg-surface border border-outline rounded p-6 flex flex-col gap-4">
+            <div class="flex items-center justify-between border-b border-outline pb-3">
+              <span class="font-mono text-mono-index text-primary uppercase" data-design-text-token="mono-index">LOG AUDIT KEAMANAN</span>
+              <span class="font-mono text-mono-index text-ink-muted" data-design-text-token="mono-index">3 AKTIVITAS TERAKHIR</span>
+            </div>
+            <div class="divide-y divide-outline">
+              <div class="py-2.5 flex items-center justify-between gap-4">
+                <span class="font-mono text-mono-index text-on-surface" data-design-text-token="mono-index">bulk_import_certificates</span>
+                <span class="font-body text-label-sm text-ink-secondary" data-design-text-token="label-sm">42 sertifikat XLSMART diterbitkan</span>
+                <span class="font-mono text-mono-index text-ink-muted tabular-nums" data-design-text-token="mono-index">04 Des</span>
+              </div>
+              <div class="py-2.5 flex items-center justify-between gap-4">
+                <span class="font-mono text-mono-index text-on-surface" data-design-text-token="mono-index">update_lead_status</span>
+                <span class="font-body text-label-sm text-ink-secondary" data-design-text-token="label-sm">Imigrasi Pontianak -&gt; Proposal</span>
+                <span class="font-mono text-mono-index text-ink-muted tabular-nums" data-design-text-token="mono-index">03 Des</span>
+              </div>
+              <div class="py-2.5 flex items-center justify-between gap-4">
+                <span class="font-mono text-mono-index text-on-surface" data-design-text-token="mono-index">upload_pdf</span>
+                <span class="font-body text-label-sm text-ink-secondary" data-design-text-token="label-sm">Company Profile 2026 terverifikasi %PDF-</span>
+                <span class="font-mono text-mono-index text-ink-muted tabular-nums" data-design-text-token="mono-index">01 Des</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      var roleSelect = document.getElementById("role-switcher");
+      var roleLabel = document.getElementById("cms-role-label");
+      if (roleSelect && roleLabel) {
+        roleSelect.addEventListener("change", function () {
+          if (roleSelect.value === "branch_admin") {
+            roleLabel.textContent = "branch_admin · Pontianak HQ";
+          } else {
+            roleLabel.textContent = "super_admin · Holding HQ";
+          }
+        });
+      }
+
+      var exportBtn = document.getElementById("export-csv-btn");
+      var csvNotice = document.getElementById("csv-notice");
+      if (exportBtn && csvNotice) {
+        exportBtn.addEventListener("click", function () {
+          csvNotice.classList.remove("hidden");
+        });
+      }
+    })();
+  </script>
+
+
+
+</body></html>

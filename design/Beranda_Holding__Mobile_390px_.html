@@ -1,0 +1,280 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda Holding Kibarnesia (Mobile 390px)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="cf1882368e9a545b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#C8102E',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#A10B23',
+        'on-primary-hover': '#FFFFFF',
+        'primary-tint': '#FDF2F4',
+        'on-primary-tint': '#9B0A22',
+        'surface': '#FFFFFF',
+        'on-surface': '#121214',
+        'surface-paper': '#F7F5F2',
+        'on-surface-paper': '#121214',
+        'editorial-dark': '#160B0D',
+        'on-editorial-dark': '#F9F8F6',
+        'accent-on-dark': '#FF6B7F',
+        'ink-secondary': '#4A4A52',
+        'ink-muted': '#666670',
+        'outline': '#E3E3E6',
+        'outline-dark': '#362024',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '64px', letterSpacing: '-2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-accent': ['64px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-accent-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-1px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-index': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'panel-reveal': '320ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'panel-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'panel-reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+
+  <div class="min-h-screen flex flex-col bg-surface">
+
+    <!-- Mobile Sticky Header -->
+    <header class="sticky top-0 z-40 bg-surface/95 backdrop-blur-sm border-b border-outline">
+      <div class="px-4 h-16 flex items-center justify-between gap-3">
+        <a href="#top" class="flex items-center gap-2.5 min-h-11">
+          <div class="w-8 h-8 rounded-xs bg-primary text-on-primary flex items-center justify-center font-headline text-label-lg">
+            <span data-design-text-token="label-lg">K</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-label-lg text-on-surface tracking-tight leading-none" data-design-text-token="label-lg">KIBARNESIA</span>
+            <span class="font-mono text-mono-index text-ink-muted uppercase leading-none mt-1" data-design-text-token="mono-index">EST. 2010</span>
+          </div>
+        </a>
+
+        <button type="button" id="mobile-menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center min-h-11 min-w-11 rounded-sm bg-surface text-on-surface border border-outline">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <!-- Expandable Mobile Drawer -->
+      <nav id="mobile-drawer" aria-label="Navigasi Mobile" class="hidden border-t border-outline bg-surface px-4 py-4 flex-col gap-1">
+        <a href="#pilar" class="min-h-11 px-2 flex items-center font-headline text-label-lg text-on-surface border-b border-outline">4 Pilar Bisnis</a>
+        <a href="#mitra" class="min-h-11 px-2 flex items-center font-headline text-label-lg text-on-surface border-b border-outline">Jaringan 7 Mitra</a>
+        <a href="#studi-kasus" class="min-h-11 px-2 flex items-center font-headline text-label-lg text-on-surface border-b border-outline">Studi Kasus</a>
+        <a href="#verifikasi" class="min-h-11 px-2 flex items-center font-headline text-label-lg text-on-surface">Verifikasi Sertifikat</a>
+      </nav>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- 1. Mobile Hero Holding -->
+      <section class="border-b border-outline bg-surface px-4 py-8 flex flex-col gap-6">
+        <div class="flex items-center gap-2.5 pb-3 border-b border-outline">
+          <span class="inline-block w-2 h-2 rounded-full bg-primary" aria-hidden="true"></span>
+          <span class="font-mono text-mono-index text-ink-muted uppercase tabular-nums" data-design-text-token="mono-index">PONTIANAK HQ · 4 PILAR · 7 MITRA</span>
+        </div>
+
+        <h1 class="font-headline text-display-lg-mobile text-on-surface text-balance">
+          Membangun Talenta &amp; <em class="font-display italic text-display-accent-mobile text-primary font-normal">Kepemimpinan</em> Berdampak Nyata.
+        </h1>
+
+        <p class="font-body text-body-md text-ink-secondary text-pretty">
+          Sejak 2010, Kibarnesia Holding menjadi mitra strategis korporasi, BUMN, instansi pemerintah, dan kampus dalam pelatihan SDM, komunikasi publik, dan sertifikasi.
+        </p>
+
+        <div class="flex flex-col gap-3">
+          <a href="../estimasi-program/EstimasiProgramB2B.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 min-h-11 px-5 py-3 rounded-sm bg-primary text-on-primary hover:bg-primary-hover">
+            <span class="font-headline text-label-lg" data-design-text-token="label-lg">Rancang Program B2B</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+          <a href="#mitra" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center min-h-11 px-5 py-3 rounded-sm bg-surface text-on-surface border border-outline">
+            <span class="font-headline text-label-lg" data-design-text-token="label-lg">Eksplorasi 7 Mitra</span>
+          </a>
+        </div>
+
+        <!-- Mobile Hero Documentary Image -->
+        <figure class="bg-surface-paper border border-outline rounded-sm p-3 flex flex-col gap-2.5">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAMmBJ3tzglgjHFTvFA3U_BBbYJSuufY6P_60DbxTHAbrVWUvawRZjLtU50OBN7gGWyxueyrXV6Gnoi84FvU1DnQO0wfb6otzjo7ArPi2sHCP8OOT73bcEJwLdqesPgdnajW-ZnZXjR4ASEdVfo0QQcw4OOoH7DG6TqDCEin2JdOTahnL3vr3W_z4A96aNJULirQEBvoVqhWZ9B9HDv-ri7q6cLIWEfOXIHkUvBX_mOdoidwN22ruOQTyCx5a5XFDc-3A" alt="Sesi pelatihan kepemimpinan dan komunikasi publik Kibarnesia" class="w-full aspect-[4/3] object-cover rounded-xs" data-stitch-original-src="ea42e47579146eff===../../images/hero_kibarnesia_training.jpg">
+          <figcaption class="flex items-center justify-between gap-2 pt-1 border-t border-outline">
+            <span class="font-mono text-mono-index text-primary uppercase" data-design-text-token="mono-index">DOKUMENTASI PROGRAM</span>
+            <span class="font-mono text-mono-index text-ink-muted tabular-nums" data-design-text-token="mono-index">EST. 2010</span>
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- 2. Mobile Verified Clients Strip -->
+      <section class="border-b border-outline bg-surface-paper px-4 py-6 flex flex-col gap-3">
+        <span class="font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">DIPERCAYA KORPORASI &amp; INSTANSI</span>
+        <div class="grid grid-cols-2 border border-outline rounded-xs bg-surface divide-x divide-y divide-outline">
+          <div class="p-3 text-center font-headline text-label-sm text-on-surface">XLSMART Tbk</div>
+          <div class="p-3 text-center font-headline text-label-sm text-on-surface">Kitabisa</div>
+          <div class="p-3 text-center font-headline text-label-sm text-on-surface">Imigrasi Pontianak</div>
+          <div class="p-3 text-center font-headline text-label-sm text-on-surface">UNTAN</div>
+          <div class="p-3 text-center font-headline text-label-sm text-on-surface">UBSI Pontianak</div>
+          <div class="p-3 text-center font-headline text-label-sm text-on-surface">YSDK Kalbar</div>
+        </div>
+      </section>
+
+      <!-- 3. Mobile 4 Pilar Accordion -->
+      <section id="pilar" class="border-b border-outline bg-surface px-4 py-8 flex flex-col gap-5">
+        <div class="flex flex-col gap-1.5">
+          <span class="font-mono text-mono-index text-primary uppercase" data-design-text-token="mono-index">4 PILAR BISNIS</span>
+          <h2 class="font-headline text-headline-lg-mobile text-on-surface">Unit Layanan Terintegrasi</h2>
+        </div>
+
+        <div class="border border-outline rounded divide-y divide-outline">
+          <div class="p-4 bg-primary-tint flex flex-col gap-1.5">
+            <span class="font-mono text-mono-index text-on-primary-tint tabular-nums" data-design-text-token="mono-index">PILAR 01 · B2B &amp; B2G</span>
+            <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Kibar Training Center (KTC)</h3>
+            <p class="font-body text-body-md text-ink-secondary" data-design-text-token="body-md">In-House Corporate Training, Leadership, Sales, &amp; Service Excellence.</p>
+          </div>
+          <div class="p-4 bg-surface flex flex-col gap-1.5">
+            <span class="font-mono text-mono-index text-ink-muted tabular-nums" data-design-text-token="mono-index">PILAR 02 · LINTAS PROVINSI</span>
+            <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Sekolah Public Speaking (SPS)</h3>
+            <p class="font-body text-body-md text-ink-secondary" data-design-text-token="body-md">Pelatihan Public Speaking, MC, Broadcasting, &amp; Personal Branding.</p>
+          </div>
+          <div class="p-4 bg-surface flex flex-col gap-1.5">
+            <span class="font-mono text-mono-index text-ink-muted tabular-nums" data-design-text-token="mono-index">PILAR 03 · CSR &amp; UMKM</span>
+            <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Kibar Consulting</h3>
+            <p class="font-body text-body-md text-ink-secondary" data-design-text-token="body-md">Konsultasi SDM, Branding Creation, Digital Marketing &amp; CSR.</p>
+          </div>
+          <div class="p-4 bg-surface flex flex-col gap-1.5">
+            <span class="font-mono text-mono-index text-ink-muted tabular-nums" data-design-text-token="mono-index">PILAR 04 · VOKASI</span>
+            <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Kibar Academy</h3>
+            <p class="font-body text-body-md text-ink-secondary" data-design-text-token="body-md">Sertifikasi Profesi Kompetensi/BNSP &amp; Inkubasi Talenta.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Mobile 7 Mitra Dark Block -->
+      <section id="mitra" class="bg-editorial-dark text-on-editorial-dark px-4 py-8 flex flex-col gap-5">
+        <div class="flex flex-col gap-1.5">
+          <span class="font-mono text-mono-index text-accent-on-dark uppercase tabular-nums" data-design-text-token="mono-index">EKOSISTEM · 01—07</span>
+          <h2 class="font-headline text-headline-lg-mobile text-on-editorial-dark">Jaringan 7 Mitra</h2>
+        </div>
+
+        <div class="border border-outline-dark rounded p-4 bg-on-editorial-dark/5 flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span class="font-mono text-mono-index text-accent-on-dark uppercase" data-design-text-token="mono-index">MITRA 01 · AKTIF</span>
+            <span class="font-mono text-mono-index text-on-editorial-dark/70" data-design-text-token="mono-index">PONTIANAK HQ</span>
+          </div>
+          <h3 class="font-headline text-title-lg text-on-editorial-dark" data-design-text-token="title-lg">Kibarnesia Holding HQ</h3>
+          <p class="font-body text-label-sm text-on-editorial-dark/80" data-design-text-token="label-sm">Jl. Sejahtera 1 No. 21A, Pontianak Tenggara · +62 882-1013-1313</p>
+          <a href="https://wa.me/6288210131313" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 min-h-11 px-4 py-2.5 rounded-sm bg-primary text-on-primary font-headline text-label-lg">
+            <span>Hubungi PIC via Smart WA</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_outward</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 5. Mobile E-Certificate Quick Check -->
+      <section id="verifikasi" class="bg-surface-paper border-b border-outline px-4 py-8 flex flex-col gap-4">
+        <span class="font-mono text-mono-index text-primary uppercase" data-design-text-token="mono-index">PORTAL VALIDASI</span>
+        <h2 class="font-headline text-headline-lg-mobile text-on-surface">Verifikasi E-Sertifikat</h2>
+        <a href="../verifikasi-sertifikat/PortalVerifikasiSertifikat.html" class="w-full inline-flex items-center justify-center min-h-11 px-5 py-2.5 rounded-sm bg-surface text-on-surface border border-outline font-headline text-label-lg">
+          <span>Buka Portal Verifikasi</span>
+        </a>
+      </section>
+
+    </main>
+
+    <!-- Mobile Editorial Footer -->
+    <footer class="bg-surface text-on-surface px-4 py-8 flex flex-col gap-4 border-t border-outline">
+      <span class="font-headline text-title-lg text-on-surface">Kibarnesia Holding Company</span>
+      <p class="font-body text-label-sm text-ink-secondary">
+        Jl. Sejahtera 1 No. 21A, Pontianak Tenggara, Kalimantan Barat 78124 · Smart WA +62 882-1013-1313
+      </p>
+      <span class="font-mono text-mono-index text-ink-muted uppercase pt-2 border-t border-outline tabular-nums">© 2010—2026 KIBARNESIA HOLDING</span>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById("mobile-menu-toggle");
+      var drawer = document.getElementById("mobile-drawer");
+      if (btn && drawer) {
+        btn.addEventListener("click", function () {
+          var isHidden = drawer.classList.contains("hidden");
+          if (isHidden) {
+            drawer.classList.remove("hidden");
+            drawer.classList.add("flex");
+            btn.setAttribute("aria-expanded", "true");
+          } else {
+            drawer.classList.add("hidden");
+            drawer.classList.remove("flex");
+            btn.setAttribute("aria-expanded", "false");
+          }
+        });
+      }
+    })();
+  </script>
+
+
+
+</body></html>

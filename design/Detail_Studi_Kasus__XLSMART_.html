@@ -1,0 +1,288 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Program Teman Pintar Indonesia (XLSMART) — Studi Kasus Kibarnesia</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="cf1882368e9a545b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#C8102E',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#A10B23',
+        'on-primary-hover': '#FFFFFF',
+        'primary-tint': '#FDF2F4',
+        'on-primary-tint': '#9B0A22',
+        'surface': '#FFFFFF',
+        'on-surface': '#121214',
+        'surface-paper': '#F7F5F2',
+        'on-surface-paper': '#121214',
+        'editorial-dark': '#160B0D',
+        'on-editorial-dark': '#F9F8F6',
+        'accent-on-dark': '#FF6B7F',
+        'ink-secondary': '#4A4A52',
+        'ink-muted': '#666670',
+        'outline': '#E3E3E6',
+        'outline-dark': '#362024',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '64px', letterSpacing: '-2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-accent': ['64px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-accent-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-1px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-index': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'panel-reveal': '320ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'panel-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'panel-reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+
+  <div class="min-h-screen flex flex-col bg-surface">
+
+    <!-- Corporate Header (Shared Shell) -->
+    <header class="sticky top-0 z-40 bg-surface/95 backdrop-blur-sm border-b border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="../beranda-holding/BerandaHoldingKibarnesia.html" class="flex items-center gap-3 min-h-11 group">
+          <div class="w-8 h-8 rounded-xs bg-primary text-on-primary flex items-center justify-center font-headline text-label-lg">
+            <span data-design-text-token="label-lg">K</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-on-surface tracking-tight leading-none" data-design-text-token="title-lg">KIBARNESIA</span>
+            <span class="font-mono text-mono-index text-ink-muted uppercase leading-none mt-1" data-design-text-token="mono-index">HOLDING · EST. 2010</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="../beranda-holding/BerandaHoldingKibarnesia.html#pilar" class="font-headline text-label-lg text-ink-secondary hover:text-on-surface min-h-11 inline-flex items-center transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">4 Pilar Bisnis</a>
+          <a href="../microsite-mitra/MicrositeMitraPontianak.html" class="font-headline text-label-lg text-ink-secondary hover:text-on-surface min-h-11 inline-flex items-center transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">7 Mitra</a>
+          <a href="../katalog-program/KatalogProgram.html" class="font-headline text-label-lg text-ink-secondary hover:text-on-surface min-h-11 inline-flex items-center transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Katalog Program</a>
+          <a href="#artikel" class="font-headline text-label-lg text-primary min-h-11 inline-flex items-center transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Studi Kasus</a>
+          <a href="../verifikasi-sertifikat/PortalVerifikasiSertifikat.html" class="font-headline text-label-lg text-ink-secondary hover:text-on-surface min-h-11 inline-flex items-center transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Verifikasi Sertifikat</a>
+        </nav>
+
+        <div class="hidden sm:flex items-center gap-gutter-md">
+          <a href="../estimasi-program/EstimasiProgramB2B.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center min-h-11 px-5 py-2.5 rounded-sm bg-primary text-on-primary hover:bg-primary-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-headline text-label-lg whitespace-nowrap" data-design-text-token="label-lg">Rancang Program B2B</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="artikel" class="flex-1 bg-surface">
+
+      <!-- Article Editorial Header -->
+      <section class="border-b border-outline bg-surface">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin py-10 lg:py-14">
+          <div class="flex flex-col gap-5 max-w-4xl">
+            <div class="flex flex-wrap items-center gap-2 font-mono text-mono-index text-ink-muted uppercase">
+              <a href="../beranda-holding/BerandaHoldingKibarnesia.html" class="hover:text-on-surface">HOLDING</a>
+              <span aria-hidden="true">/</span>
+              <span>STUDI KASUS</span>
+              <span aria-hidden="true">/</span>
+              <span class="text-primary">CSR IMPACT · 2025</span>
+            </div>
+
+            <h1 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">
+              Program Teman Pintar Indonesia — Akselerasi UMKM Pontianak &amp; Singkawang
+            </h1>
+
+            <p class="font-body text-body-lg text-ink-secondary text-pretty">
+              Kolaborasi strategis bersama PT XLSMART Telecom Sejahtera Tbk dalam memperkuat literasi digital, komunikasi bisnis, dan daya saing pelaku usaha mikro, kecil, dan menengah di Kalimantan Barat.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Editorial Split: Left Article Body + Right Metadata Sidebar -->
+      <section class="py-10 lg:py-14 bg-surface-paper">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+            <!-- Article Content (8 Cols) -->
+            <article class="lg:col-span-8 bg-surface border border-outline rounded overflow-hidden">
+              <div class="border-b border-outline bg-surface-paper">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCHjya8aZUcd83Muw0YZlZh6CtFl9G0KLCUmP7x3FijjJkBtrSzuNe27VTviap-dCRQX7KW7l1wUb0qIlO5zQebge2ZK0hyFqQEHCpFfF94nzYKw9jKgakLzPKRfNFyzRm39HfB91pzcu3V038DTsAup7UYykZ4-2lO3HoD8_peA2BGpHR_aCvNXtUxNp8mb7Bj3q40EcT42a-mNbMZ6PtlFDGIYeiyFK0OT2yAfqmcyaPYNtlvVuxX2dbb0zWFz4E-tg" alt="Pendampingan pelaku UMKM pada Program Teman Pintar Indonesia di Kalimantan Barat" class="w-full aspect-[16/9] object-cover" data-stitch-original-src="9bc45509071494ab===../../images/case_study_umkm_workshop.jpg">
+              </div>
+
+              <div class="p-6 lg:p-10 flex flex-col gap-8">
+                <div class="flex flex-col gap-3">
+                  <span class="font-mono text-mono-index text-primary uppercase" data-design-text-token="mono-index">01 · LATAR BELAKANG KOLABORASI</span>
+                  <h2 class="font-headline text-headline-md text-on-surface">Menjembatani Kebutuhan Literasi Digital Pelaku Usaha Daerah</h2>
+                  <p class="font-body text-body-md text-ink-secondary max-w-prose text-pretty">
+                    Pelaku UMKM di Kota Pontianak dan Singkawang memiliki produk unggulan lokal yang kuat, namun sering menghadapi kendala dalam mengemas narasi merek, mengelola pemasaran digital secara terstruktur, dan berkomunikasi secara persuasif kepada pelanggan korporat maupun ritel.
+                  </p>
+                </div>
+
+                <div class="flex flex-col gap-3 pt-6 border-t border-outline">
+                  <span class="font-mono text-mono-index text-primary uppercase" data-design-text-token="mono-index">02 · PENDEKATAN KIBARNESIA</span>
+                  <h2 class="font-headline text-headline-md text-on-surface">Sinergi Kibar Consulting &amp; Kibar Training Center</h2>
+                  <p class="font-body text-body-md text-ink-secondary max-w-prose text-pretty">
+                    Melalui dukungan program tanggung jawab sosial perusahaan (CSR) PT XLSMART Telecom Sejahtera Tbk, tim pengajar dan konsultan Kibarnesia menyusun lokakarya tatap muka berbasis praktik langsung. Peserta dibimbing mulai dari penataan identitas merek hingga pemanfaatan kanal digital untuk perluasan pasar.
+                  </p>
+                </div>
+
+                <div class="flex flex-col gap-3 pt-6 border-t border-outline">
+                  <span class="font-mono text-mono-index text-primary uppercase" data-design-text-token="mono-index">03 · FOKUS MATERI TERSTRUKTUR</span>
+                  <ul class="flex flex-col gap-2.5 font-body text-body-md text-ink-secondary list-disc pl-5">
+                    <li>Penyusunan narasi produk dan dasar *branding creation* bagi UMKM daerah.</li>
+                    <li>Praktik komunikasi bisnis dan presentasi produk yang ringkas serta meyakinkan.</li>
+                    <li>Optimalisasi pemasaran digital terarah sesuai karakteristik konsumen lokal Kalimantan Barat.</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <!-- Sticky Metadata Sidebar (4 Cols) -->
+            <aside class="lg:col-span-4 lg:sticky lg:top-28 flex flex-col gap-6">
+              <div class="bg-surface border border-outline rounded p-6 flex flex-col gap-4">
+                <span class="font-mono text-mono-index text-primary uppercase border-b border-outline pb-3" data-design-text-token="mono-index">RINGKASAN PROYEK</span>
+                <div class="flex flex-col gap-3 divide-y divide-outline">
+                  <div class="flex flex-col gap-1">
+                    <span class="font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">MITRA KORPORASI</span>
+                    <span class="font-headline text-label-lg text-on-surface" data-design-text-token="label-lg">PT XLSMART Telecom Sejahtera Tbk</span>
+                  </div>
+                  <div class="pt-3 flex flex-col gap-1">
+                    <span class="font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">WILAYAH PELAKSANAAN</span>
+                    <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Pontianak &amp; Singkawang, Kalbar</span>
+                  </div>
+                  <div class="pt-3 flex flex-col gap-1">
+                    <span class="font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">PILAR PELAKSANA</span>
+                    <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Kibar Consulting &amp; KTC</span>
+                  </div>
+                  <div class="pt-3 flex flex-col gap-1">
+                    <span class="font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">TAHUN</span>
+                    <span class="font-mono text-body-md text-on-surface tabular-nums" data-design-text-token="body-md">2025</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="bg-surface border border-outline rounded p-6 flex flex-col gap-4">
+                <h3 class="font-headline text-title-lg text-on-surface">Rancang Program CSR Serupa?</h3>
+                <p class="font-body text-body-md text-ink-secondary">
+                  Konsultasikan desain pelatihan dan pendampingan komunitas bersama tim Kibarnesia Holding HQ.
+                </p>
+                <a href="../estimasi-program/EstimasiProgramB2B.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 min-h-11 px-5 py-2.5 rounded-sm bg-primary text-on-primary hover:bg-primary-hover transition-colors duration-state-change ease-state-change">
+                  <span class="font-headline text-label-lg whitespace-nowrap" data-design-text-token="label-lg">Ajukan Estimasi Program</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </aside>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Editorial Footer Monumental (Shared Shell) -->
+    <footer class="bg-surface text-on-surface border-t border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin py-12 lg:py-16">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-12 border-b border-outline">
+          <div class="md:col-span-5 flex flex-col gap-4">
+            <span class="font-headline text-headline-md text-on-surface">Kibarnesia Holding Company</span>
+            <p class="font-body text-body-md text-ink-secondary max-w-sm text-pretty">
+              Jl. Sejahtera 1 No. 21A, Bangka Belitung Darat, Kec. Pontianak Tenggara, Kota Pontianak, Kalimantan Barat 78124.
+            </p>
+            <div class="flex items-center gap-2 pt-1">
+              <span class="font-mono text-mono-index text-primary uppercase" data-design-text-token="mono-index">SMART WA RESMI:</span>
+              <a href="https://wa.me/6288210131313" class="font-mono text-mono-index text-on-surface hover:text-primary tabular-nums" data-design-text-token="mono-index">+62 882-1013-1313</a>
+            </div>
+          </div>
+
+          <div class="md:col-span-3 flex flex-col gap-3">
+            <span class="font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">4 PILAR BISNIS</span>
+            <ul class="flex flex-col gap-2 font-body text-body-md text-ink-secondary">
+              <li><a href="../beranda-holding/BerandaHoldingKibarnesia.html#pilar" class="hover:text-on-surface">Kibar Training Center</a></li>
+              <li><a href="../beranda-holding/BerandaHoldingKibarnesia.html#pilar" class="hover:text-on-surface">Sekolah Public Speaking</a></li>
+              <li><a href="../beranda-holding/BerandaHoldingKibarnesia.html#pilar" class="hover:text-on-surface">Kibar Consulting</a></li>
+              <li><a href="../beranda-holding/BerandaHoldingKibarnesia.html#pilar" class="hover:text-on-surface">Kibar Academy</a></li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-4 flex flex-col gap-3">
+            <span class="font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">LAYANAN &amp; EKOSISTEM</span>
+            <ul class="flex flex-col gap-2 font-body text-body-md text-ink-secondary">
+              <li><a href="../microsite-mitra/MicrositeMitraPontianak.html" class="hover:text-on-surface">Direktori 7 Mitra &amp; Cabang</a></li>
+              <li><a href="../katalog-program/KatalogProgram.html" class="hover:text-on-surface">Katalog Program &amp; Jadwal</a></li>
+              <li><a href="../verifikasi-sertifikat/PortalVerifikasiSertifikat.html" class="hover:text-on-surface">Portal Verifikasi E-Sertifikat</a></li>
+              <li><a href="../estimasi-program/EstimasiProgramB2B.html" class="hover:text-on-surface">Estimasi Program B2B</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <span class="font-mono text-mono-index text-ink-muted uppercase tabular-nums" data-design-text-token="mono-index">© 2010—2026 KIBARNESIA HOLDING COMPANY</span>
+          <span class="font-body text-label-sm text-ink-muted" data-design-text-token="label-sm">Pontianak HQ · Ekosistem 4 Pilar &amp; 7 Mitra</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+
+</body></html>

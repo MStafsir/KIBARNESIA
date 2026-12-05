@@ -1,0 +1,216 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masuk CMS Enterprise — Kibarnesia Holding Company</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="cf1882368e9a545b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#C8102E',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#A10B23',
+        'on-primary-hover': '#FFFFFF',
+        'primary-tint': '#FDF2F4',
+        'on-primary-tint': '#9B0A22',
+        'surface': '#FFFFFF',
+        'on-surface': '#121214',
+        'surface-paper': '#F7F5F2',
+        'on-surface-paper': '#121214',
+        'editorial-dark': '#160B0D',
+        'on-editorial-dark': '#F9F8F6',
+        'accent-on-dark': '#FF6B7F',
+        'ink-secondary': '#4A4A52',
+        'ink-muted': '#666670',
+        'outline': '#E3E3E6',
+        'outline-dark': '#362024',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '64px', letterSpacing: '-2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-accent': ['64px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-accent-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-1px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-index': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'panel-reveal': '320ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'panel-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'panel-reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface-paper text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+
+  <div class="min-h-screen flex flex-col justify-between bg-surface-paper px-4 py-10">
+
+    <!-- Top Back Link -->
+    <div class="max-w-md w-full mx-auto">
+      <a href="../beranda-holding/BerandaHoldingKibarnesia.html" class="inline-flex items-center gap-2 min-h-11 font-mono text-mono-index text-ink-secondary hover:text-on-surface uppercase">
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
+        <span>Kembali ke Beranda Holding</span>
+      </a>
+    </div>
+
+    <!-- Centered Auth Card -->
+    <main class="max-w-md w-full mx-auto my-auto py-6">
+      <div class="bg-surface border border-outline rounded p-8 flex flex-col gap-6">
+
+        <div class="flex items-center gap-3 pb-5 border-b border-outline">
+          <div class="w-9 h-9 rounded-xs bg-primary text-on-primary flex items-center justify-center font-headline text-label-lg">
+            <span data-design-text-token="label-lg">K</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-on-surface leading-none" data-design-text-token="title-lg">KIBARNESIA CMS</span>
+            <span class="font-mono text-mono-index text-ink-muted uppercase leading-none mt-1" data-design-text-token="mono-index">AKSES TERBATAS · RBAC</span>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-1.5">
+          <h1 class="font-headline text-headline-md text-on-surface">Masuk ke Panel Pengelola</h1>
+          <p class="font-body text-body-md text-ink-secondary">
+            Khusus akun resmi Holding HQ (<span class="font-mono text-label-sm">super_admin</span>), PIC Mitra (<span class="font-mono text-label-sm">branch_admin</span>), dan tim redaksi (<span class="font-mono text-label-sm">editor</span>).
+          </p>
+        </div>
+
+        <form id="login-form" class="flex flex-col gap-4">
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+            <span class="font-headline text-label-lg text-on-surface" data-design-text-token="label-lg">Email Organisasi</span>
+            <input id="login-email" type="email" required autocomplete="email" placeholder="nama@kibarnesia.id" class="min-h-11 px-3.5 py-2.5 rounded-sm bg-surface border border-outline text-body-md text-on-surface placeholder:text-ink-muted focus:border-primary focus:ring-1 focus:ring-primary">
+          </label>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="login-password" class="font-headline text-label-lg text-on-surface" data-design-text-token="label-lg">Kata Sandi</label>
+            <div class="relative flex items-center">
+              <input id="login-password" type="password" required autocomplete="current-password" placeholder="Minimal 8 karakter dengan simbol" class="w-full min-h-11 pl-3.5 pr-12 py-2.5 rounded-sm bg-surface border border-outline text-body-md text-on-surface placeholder:text-ink-muted focus:border-primary focus:ring-1 focus:ring-primary">
+              <button type="button" id="toggle-pw" aria-label="Tampilkan kata sandi" class="absolute right-1 min-h-11 min-w-11 inline-flex items-center justify-center text-ink-muted hover:text-on-surface">
+                <span id="pw-icon" class="material-symbols-outlined text-[18px]" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Turnstile Verification Placeholder -->
+          <div class="rounded-sm border border-outline bg-surface-paper px-4 py-3 flex items-center justify-between">
+            <div class="flex items-center gap-2.5">
+              <span class="inline-block w-2.5 h-2.5 rounded-full bg-success" aria-hidden="true"></span>
+              <span class="font-body text-label-sm text-on-surface">Verifikasi keamanan aktif</span>
+            </div>
+            <span class="font-mono text-mono-index text-ink-muted uppercase">RATE LIMIT 5/15M</span>
+          </div>
+
+          <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center min-h-11 px-5 py-3 rounded-sm bg-primary text-on-primary hover:bg-primary-hover transition-colors duration-state-change ease-state-change">
+            <span class="font-headline text-label-lg whitespace-nowrap" data-design-text-token="label-lg">Masuk ke Dashboard CMS</span>
+          </button>
+        </form>
+
+        <div id="login-notice" class="hidden rounded-sm border border-outline bg-primary-tint p-3.5 text-label-sm text-on-primary-tint"></div>
+
+        <div class="pt-4 border-t border-outline flex flex-col gap-1">
+          <span class="font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">KEBIJAKAN AKSES</span>
+          <p class="font-body text-label-sm text-ink-secondary" data-design-text-token="label-sm">
+            Pendaftaran publik dinonaktifkan. Penambahan akun PIC mitra atau reset sandi dilakukan oleh Super Admin Holding HQ.
+          </p>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Minimal Auth Footer -->
+    <footer class="max-w-md w-full mx-auto text-center">
+      <span class="font-mono text-mono-index text-ink-muted uppercase tabular-nums">© 2010—2026 KIBARNESIA HOLDING COMPANY</span>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var pwInput = document.getElementById("login-password");
+      var toggleBtn = document.getElementById("toggle-pw");
+      var pwIcon = document.getElementById("pw-icon");
+      if (pwInput && toggleBtn && pwIcon) {
+        toggleBtn.addEventListener("click", function () {
+          if (pwInput.type === "password") {
+            pwInput.type = "text";
+            pwIcon.textContent = "visibility_off";
+            toggleBtn.setAttribute("aria-label", "Sembunyikan kata sandi");
+          } else {
+            pwInput.type = "password";
+            pwIcon.textContent = "visibility";
+            toggleBtn.setAttribute("aria-label", "Tampilkan kata sandi");
+          }
+        });
+      }
+
+      var form = document.getElementById("login-form");
+      var notice = document.getElementById("login-notice");
+      if (form && notice) {
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          notice.classList.remove("hidden");
+          notice.textContent = "Pratinjau UI berhasil: pada implementasi produksi, sesi Better Auth akan mengarahkan ke /admin sesuai role.";
+        });
+      }
+    })();
+  </script>
+
+
+
+</body></html>

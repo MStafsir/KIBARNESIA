@@ -1,0 +1,424 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Program &amp; Jadwal Batch — Kibarnesia Holding Company</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="cf1882368e9a545b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#C8102E',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#A10B23',
+        'on-primary-hover': '#FFFFFF',
+        'primary-tint': '#FDF2F4',
+        'on-primary-tint': '#9B0A22',
+        'surface': '#FFFFFF',
+        'on-surface': '#121214',
+        'surface-paper': '#F7F5F2',
+        'on-surface-paper': '#121214',
+        'editorial-dark': '#160B0D',
+        'on-editorial-dark': '#F9F8F6',
+        'accent-on-dark': '#FF6B7F',
+        'ink-secondary': '#4A4A52',
+        'ink-muted': '#666670',
+        'outline': '#E3E3E6',
+        'outline-dark': '#362024',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '64px', letterSpacing: '-2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-accent': ['64px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-accent-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-1px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-index': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'panel-reveal': '320ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'panel-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'panel-reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+
+  <div class="min-h-screen flex flex-col bg-surface">
+
+    <!-- Corporate Header (Shared Shell) -->
+    <header class="sticky top-0 z-40 bg-surface/95 backdrop-blur-sm border-b border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="../beranda-holding/BerandaHoldingKibarnesia.html" class="flex items-center gap-3 min-h-11 group">
+          <div class="w-8 h-8 rounded-xs bg-primary text-on-primary flex items-center justify-center font-headline text-label-lg">
+            <span data-design-text-token="label-lg">K</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-on-surface tracking-tight leading-none" data-design-text-token="title-lg">KIBARNESIA</span>
+            <span class="font-mono text-mono-index text-ink-muted uppercase leading-none mt-1" data-design-text-token="mono-index">HOLDING · EST. 2010</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="../beranda-holding/BerandaHoldingKibarnesia.html#pilar" class="font-headline text-label-lg text-ink-secondary hover:text-on-surface min-h-11 inline-flex items-center transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">4 Pilar Bisnis</a>
+          <a href="../microsite-mitra/MicrositeMitraPontianak.html" class="font-headline text-label-lg text-ink-secondary hover:text-on-surface min-h-11 inline-flex items-center transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">7 Mitra</a>
+          <a href="#katalog" class="font-headline text-label-lg text-primary min-h-11 inline-flex items-center transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Katalog Program</a>
+          <a href="../verifikasi-sertifikat/PortalVerifikasiSertifikat.html" class="font-headline text-label-lg text-ink-secondary hover:text-on-surface min-h-11 inline-flex items-center transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Verifikasi Sertifikat</a>
+        </nav>
+
+        <div class="hidden sm:flex items-center gap-gutter-md">
+          <a href="../estimasi-program/EstimasiProgramB2B.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center min-h-11 px-5 py-2.5 rounded-sm bg-primary text-on-primary hover:bg-primary-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-headline text-label-lg whitespace-nowrap" data-design-text-token="label-lg">Rancang Program B2B</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="katalog" class="flex-1 bg-surface-paper">
+
+      <!-- Page Header -->
+      <section class="bg-surface border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin py-10 lg:py-14">
+          <div class="flex flex-col gap-4 max-w-3xl">
+            <div class="flex items-center gap-2 font-mono text-mono-index text-ink-muted uppercase">
+              <span>HOLDING</span>
+              <span aria-hidden="true">/</span>
+              <span class="text-primary">KATALOG PROGRAM</span>
+            </div>
+            <h1 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">
+              Direktori Pelatihan, Konsultasi &amp; Sertifikasi Kibarnesia
+            </h1>
+            <p class="font-body text-body-lg text-ink-secondary text-pretty">
+              Telusuri seluruh program lintas empat pilar bisnis untuk kebutuhan korporasi, instansi pemerintah, akademisi, dan pengembangan profesional.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Multi-Dimensional Filter Bar -->
+      <section class="bg-surface border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin py-6">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-end">
+            <label class="md:col-span-5 flex flex-col gap-1.5">
+              <span class="font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">CARI PROGRAM</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined text-[18px] text-ink-muted absolute left-3.5 pointer-events-none" aria-hidden="true">search</span>
+                <input id="prog-search" type="search" placeholder="Cari topik pelatihan, public speaking, BNSP..." class="w-full min-h-11 pl-10 pr-3.5 py-2 rounded-sm bg-surface border border-outline text-body-md text-on-surface placeholder:text-ink-muted focus:border-primary focus:ring-1 focus:ring-primary">
+              </div>
+            </label>
+
+            <label class="md:col-span-4 flex flex-col gap-1.5">
+              <span class="font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">PILAR UNIT BISNIS</span>
+              <select id="prog-pillar-filter" class="min-h-11 pl-3.5 pr-9 py-2 rounded-sm bg-surface border border-outline text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+                <option value="all">Semua Pilar (04)</option>
+                <option value="ktc">Kibar Training Center (KTC)</option>
+                <option value="sps">Sekolah Public Speaking (SPS)</option>
+                <option value="consulting">Kibar Consulting</option>
+                <option value="academy">Kibar Academy</option>
+              </select>
+            </label>
+
+            <label class="md:col-span-3 flex flex-col gap-1.5">
+              <span class="font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">FORMAT</span>
+              <select id="prog-format-filter" class="min-h-11 pl-3.5 pr-9 py-2 rounded-sm bg-surface border border-outline text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+                <option value="all">Semua Format</option>
+                <option value="in_house">In-House B2B</option>
+                <option value="public_class">Public Class</option>
+                <option value="consulting">Konsultasi / CSR</option>
+                <option value="certification">Sertifikasi</option>
+              </select>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <!-- Program Grid -->
+      <section class="py-10 lg:py-14">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin">
+          <div class="flex items-center justify-between mb-6">
+            <span id="prog-count" class="font-mono text-mono-index text-ink-muted uppercase tabular-nums" data-design-text-token="mono-index">MENAMPILKAN 6 PROGRAM</span>
+            <button type="button" id="prog-reset" class="hidden font-mono text-mono-index text-primary hover:underline min-h-11 px-2">RESET FILTER</button>
+          </div>
+
+          <div id="catalog-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+
+            <article data-pillar="ktc" data-format="in_house" data-title="komunikasi empatik service excellence layanan publik" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-item bg-surface border border-outline rounded p-6 flex flex-col justify-between gap-6">
+              <div class="flex flex-col gap-3">
+                <header class="flex flex-col gap-1">
+                  <span class="font-mono text-mono-index text-primary uppercase" data-design-text-token="mono-index">KTC · IN-HOUSE B2B/B2G</span>
+                  <h2 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Service Excellence &amp; Komunikasi Empatik</h2>
+                  <p class="font-body text-label-sm text-ink-muted" data-design-text-token="label-sm">Offline / Hybrid · 2 Hari Intensif</p>
+                </header>
+                <p class="font-body text-body-md text-ink-secondary" data-design-text-token="body-md">Standarisasi komunikasi garda depan instansi layanan publik dan tim frontliner korporasi.</p>
+              </div>
+              <footer class="pt-4 border-t border-outline flex items-center justify-between">
+                <span class="font-mono text-mono-index text-ink-muted" data-design-text-token="mono-index">PENAWARAN B2B</span>
+                <a href="../estimasi-program/EstimasiProgramB2B.html" class="inline-flex items-center gap-1.5 font-headline text-label-lg text-primary hover:text-primary-hover min-h-11" data-design-text-token="label-lg">
+                  <span>Hitung Estimasi</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-pillar="sps" data-format="public_class" data-title="sekolah public speaking mc broadcasting personal branding" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-item bg-surface border border-outline rounded p-6 flex flex-col justify-between gap-6">
+              <div class="flex flex-col gap-3">
+                <header class="flex flex-col gap-1">
+                  <span class="font-mono text-mono-index text-primary uppercase" data-design-text-token="mono-index">SPS · PUBLIC CLASS</span>
+                  <h2 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Public Speaking, MC &amp; Personal Branding</h2>
+                  <p class="font-body text-label-sm text-ink-muted" data-design-text-token="label-sm">Offline / Privat · Kalbar &amp; Sulsel</p>
+                </header>
+                <p class="font-body text-body-md text-ink-secondary" data-design-text-token="body-md">Pembekalan teknik vokal, penguasaan panggung, dan komunikasi persuasif untuk profesional dan mahasiswa.</p>
+              </div>
+              <footer class="pt-4 border-t border-outline flex items-center justify-between">
+                <span class="font-mono text-mono-index text-ink-muted" data-design-text-token="mono-index">BATCH TERBUKA</span>
+                <a href="https://wa.me/6288210131313?text=Halo%20Kibarnesia%2C%20info%20jadwal%20Sekolah%20Public%20Speaking." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-headline text-label-lg text-primary hover:text-primary-hover min-h-11" data-design-text-token="label-lg">
+                  <span>Daftar via WA</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_outward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-pillar="consulting" data-format="consulting" data-title="pendampingan program csr umkm digital marketing branding" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-item bg-surface border border-outline rounded p-6 flex flex-col justify-between gap-6">
+              <div class="flex flex-col gap-3">
+                <header class="flex flex-col gap-1">
+                  <span class="font-mono text-mono-index text-primary uppercase" data-design-text-token="mono-index">CONSULTING · CSR &amp; UMKM</span>
+                  <h2 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Pendampingan CSR &amp; Akselerasi UMKM</h2>
+                  <p class="font-body text-label-sm text-ink-muted" data-design-text-token="label-sm">Hybrid · Pendampingan Terukur</p>
+                </header>
+                <p class="font-body text-body-md text-ink-secondary" data-design-text-token="body-md">Perancangan dan eksekusi program pemberdayaan UMKM berbasis literasi digital dan penguatan merek.</p>
+              </div>
+              <footer class="pt-4 border-t border-outline flex items-center justify-between">
+                <span class="font-mono text-mono-index text-ink-muted" data-design-text-token="mono-index">KEMITRAAN CSR</span>
+                <a href="../estimasi-program/EstimasiProgramB2B.html" class="inline-flex items-center gap-1.5 font-headline text-label-lg text-primary hover:text-primary-hover min-h-11" data-design-text-token="label-lg">
+                  <span>Hitung Estimasi</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-pillar="academy" data-format="certification" data-title="sertifikasi profesi bnsp kompetensi vokasi siap kerja" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-item bg-surface border border-outline rounded p-6 flex flex-col justify-between gap-6">
+              <div class="flex flex-col gap-3">
+                <header class="flex flex-col gap-1">
+                  <span class="font-mono text-mono-index text-primary uppercase" data-design-text-token="mono-index">ACADEMY · SERTIFIKASI</span>
+                  <h2 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Program Vokasi &amp; Sertifikasi Profesi</h2>
+                  <p class="font-body text-label-sm text-ink-muted" data-design-text-token="label-sm">Offline / Hybrid · E-Sertifikat</p>
+                </header>
+                <p class="font-body text-body-md text-ink-secondary" data-design-text-token="body-md">Inkubasi talenta siap kerja dan fasilitasi uji kompetensi sesuai skema sertifikasi profesi.</p>
+              </div>
+              <footer class="pt-4 border-t border-outline flex items-center justify-between">
+                <span class="font-mono text-mono-index text-ink-muted" data-design-text-token="mono-index">SKEMA KOMPETENSI</span>
+                <a href="../verifikasi-sertifikat/PortalVerifikasiSertifikat.html" class="inline-flex items-center gap-1.5 font-headline text-label-lg text-primary hover:text-primary-hover min-h-11" data-design-text-token="label-lg">
+                  <span>Cek E-Sertifikat</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-pillar="ktc" data-format="in_house" data-title="kepemimpinan leadership sales marketing korporasi" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-item bg-surface border border-outline rounded p-6 flex flex-col justify-between gap-6">
+              <div class="flex flex-col gap-3">
+                <header class="flex flex-col gap-1">
+                  <span class="font-mono text-mono-index text-primary uppercase" data-design-text-token="mono-index">KTC · IN-HOUSE B2B</span>
+                  <h2 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Executive Leadership &amp; Sales Mastery</h2>
+                  <p class="font-body text-label-sm text-ink-muted" data-design-text-token="label-sm">In-House · 2—3 Hari</p>
+                </header>
+                <p class="font-body text-body-md text-ink-secondary" data-design-text-token="body-md">Penguatan kepemimpinan manajerial, strategi negosiasi tim penjualan, dan eksekusi target korporat.</p>
+              </div>
+              <footer class="pt-4 border-t border-outline flex items-center justify-between">
+                <span class="font-mono text-mono-index text-ink-muted" data-design-text-token="mono-index">PENAWARAN B2B</span>
+                <a href="../estimasi-program/EstimasiProgramB2B.html" class="inline-flex items-center gap-1.5 font-headline text-label-lg text-primary hover:text-primary-hover min-h-11" data-design-text-token="label-lg">
+                  <span>Hitung Estimasi</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-pillar="consulting" data-format="consulting" data-title="holistic quotient training beasiswa mahasiswa kampus" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-item bg-surface border border-outline rounded p-6 flex flex-col justify-between gap-6">
+              <div class="flex flex-col gap-3">
+                <header class="flex flex-col gap-1">
+                  <span class="font-mono text-mono-index text-primary uppercase" data-design-text-token="mono-index">ACADEMY · KAMPUS</span>
+                  <h2 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Holistic Quotient Training Mahasiswa</h2>
+                  <p class="font-body text-label-sm text-ink-muted" data-design-text-token="label-sm">Offline · Sinergi Kampus</p>
+                </header>
+                <p class="font-body text-body-md text-ink-secondary" data-design-text-token="body-md">Pembinaan karakter, kecerdasan emosional, dan kesiapan karier bagi mahasiswa dan penerima beasiswa.</p>
+              </div>
+              <footer class="pt-4 border-t border-outline flex items-center justify-between">
+                <span class="font-mono text-mono-index text-ink-muted" data-design-text-token="mono-index">SINERGI AKADEMIK</span>
+                <a href="../estimasi-program/EstimasiProgramB2B.html" class="inline-flex items-center gap-1.5 font-headline text-label-lg text-primary hover:text-primary-hover min-h-11" data-design-text-token="label-lg">
+                  <span>Hitung Estimasi</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+          </div>
+
+          <!-- Empty State -->
+          <div id="catalog-empty" class="hidden bg-surface border border-outline rounded p-12 text-center flex flex-col items-center gap-3">
+            <span class="font-mono text-mono-index text-primary uppercase" data-design-text-token="mono-index">TIDAK ADA HASIL</span>
+            <h3 class="font-headline text-title-lg text-on-surface">Program yang Anda cari belum ditemukan</h3>
+            <p class="font-body text-body-md text-ink-secondary max-w-md">Coba ubah kata kunci pencarian atau reset filter pilar untuk melihat seluruh program Kibarnesia.</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Editorial Footer Monumental (Shared Shell) -->
+    <footer class="bg-surface text-on-surface border-t border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin py-12 lg:py-16">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-12 border-b border-outline">
+          <div class="md:col-span-5 flex flex-col gap-4">
+            <span class="font-headline text-headline-md text-on-surface">Kibarnesia Holding Company</span>
+            <p class="font-body text-body-md text-ink-secondary max-w-sm text-pretty">
+              Jl. Sejahtera 1 No. 21A, Bangka Belitung Darat, Kec. Pontianak Tenggara, Kota Pontianak, Kalimantan Barat 78124.
+            </p>
+            <div class="flex items-center gap-2 pt-1">
+              <span class="font-mono text-mono-index text-primary uppercase" data-design-text-token="mono-index">SMART WA RESMI:</span>
+              <a href="https://wa.me/6288210131313" class="font-mono text-mono-index text-on-surface hover:text-primary tabular-nums" data-design-text-token="mono-index">+62 882-1013-1313</a>
+            </div>
+          </div>
+
+          <div class="md:col-span-3 flex flex-col gap-3">
+            <span class="font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">4 PILAR BISNIS</span>
+            <ul class="flex flex-col gap-2 font-body text-body-md text-ink-secondary">
+              <li><a href="../beranda-holding/BerandaHoldingKibarnesia.html#pilar" class="hover:text-on-surface">Kibar Training Center</a></li>
+              <li><a href="../beranda-holding/BerandaHoldingKibarnesia.html#pilar" class="hover:text-on-surface">Sekolah Public Speaking</a></li>
+              <li><a href="../beranda-holding/BerandaHoldingKibarnesia.html#pilar" class="hover:text-on-surface">Kibar Consulting</a></li>
+              <li><a href="../beranda-holding/BerandaHoldingKibarnesia.html#pilar" class="hover:text-on-surface">Kibar Academy</a></li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-4 flex flex-col gap-3">
+            <span class="font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">LAYANAN &amp; EKOSISTEM</span>
+            <ul class="flex flex-col gap-2 font-body text-body-md text-ink-secondary">
+              <li><a href="../microsite-mitra/MicrositeMitraPontianak.html" class="hover:text-on-surface">Direktori 7 Mitra &amp; Cabang</a></li>
+              <li><a href="#katalog" class="hover:text-on-surface">Katalog Program &amp; Jadwal</a></li>
+              <li><a href="../verifikasi-sertifikat/PortalVerifikasiSertifikat.html" class="hover:text-on-surface">Portal Verifikasi E-Sertifikat</a></li>
+              <li><a href="../estimasi-program/EstimasiProgramB2B.html" class="hover:text-on-surface">Estimasi Program B2B</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <span class="font-mono text-mono-index text-ink-muted uppercase tabular-nums" data-design-text-token="mono-index">© 2010—2026 KIBARNESIA HOLDING COMPANY</span>
+          <span class="font-body text-label-sm text-ink-muted" data-design-text-token="label-sm">Pontianak HQ · Ekosistem 4 Pilar &amp; 7 Mitra</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var search = document.getElementById("prog-search");
+      var pillar = document.getElementById("prog-pillar-filter");
+      var format = document.getElementById("prog-format-filter");
+      var resetBtn = document.getElementById("prog-reset");
+      var countEl = document.getElementById("prog-count");
+      var emptyEl = document.getElementById("catalog-empty");
+      var items = document.querySelectorAll(".catalog-item");
+
+      function applyFilters() {
+        var q = (search.value || "").trim().toLowerCase();
+        var p = pillar.value;
+        var f = format.value;
+        var visible = 0;
+
+        items.forEach(function (item) {
+          var matchQ = !q || (item.getAttribute("data-title") || "").indexOf(q) !== -1;
+          var matchP = p === "all" || item.getAttribute("data-pillar") === p;
+          var matchF = f === "all" || item.getAttribute("data-format") === f;
+          if (matchQ && matchP && matchF) {
+            item.classList.remove("hidden");
+            visible++;
+          } else {
+            item.classList.add("hidden");
+          }
+        });
+
+        countEl.textContent = "MENAMPILKAN " + visible + " PROGRAM";
+        if (visible === 0) {
+          emptyEl.classList.remove("hidden");
+        } else {
+          emptyEl.classList.add("hidden");
+        }
+
+        if (q || p !== "all" || f !== "all") {
+          resetBtn.classList.remove("hidden");
+        } else {
+          resetBtn.classList.add("hidden");
+        }
+      }
+
+      search.addEventListener("input", applyFilters);
+      pillar.addEventListener("change", applyFilters);
+      format.addEventListener("change", applyFilters);
+      resetBtn.addEventListener("click", function () {
+        search.value = "";
+        pillar.value = "all";
+        format.value = "all";
+        applyFilters();
+      });
+    })();
+  </script>
+
+
+
+</body></html>

@@ -1,0 +1,384 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Verifikasi E-Sertifikat — Kibarnesia Holding Company</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="cf1882368e9a545b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#C8102E',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#A10B23',
+        'on-primary-hover': '#FFFFFF',
+        'primary-tint': '#FDF2F4',
+        'on-primary-tint': '#9B0A22',
+        'surface': '#FFFFFF',
+        'on-surface': '#121214',
+        'surface-paper': '#F7F5F2',
+        'on-surface-paper': '#121214',
+        'editorial-dark': '#160B0D',
+        'on-editorial-dark': '#F9F8F6',
+        'accent-on-dark': '#FF6B7F',
+        'ink-secondary': '#4A4A52',
+        'ink-muted': '#666670',
+        'outline': '#E3E3E6',
+        'outline-dark': '#362024',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '64px', letterSpacing: '-2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-accent': ['64px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-accent-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-1px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-index': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'panel-reveal': '320ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'panel-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'panel-reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+
+  <div class="min-h-screen flex flex-col bg-surface">
+
+    <!-- Corporate Header (Shared Shell) -->
+    <header class="sticky top-0 z-40 bg-surface/95 backdrop-blur-sm border-b border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="flex items-center gap-3 min-h-11 group">
+          <div class="w-8 h-8 rounded-xs bg-primary text-on-primary flex items-center justify-center font-headline text-label-lg">
+            <span data-design-text-token="label-lg">K</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-on-surface tracking-tight leading-none" data-design-text-token="title-lg">KIBARNESIA</span>
+            <span class="font-mono text-mono-index text-ink-muted uppercase leading-none mt-1" data-design-text-token="mono-index">HOLDING · EST. 2010</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="#pilar" class="font-headline text-label-lg text-ink-secondary hover:text-on-surface min-h-11 inline-flex items-center transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">4 Pilar Bisnis</a>
+          <a href="#mitra" class="font-headline text-label-lg text-ink-secondary hover:text-on-surface min-h-11 inline-flex items-center transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">7 Mitra</a>
+          <a href="#studi-kasus" class="font-headline text-label-lg text-ink-secondary hover:text-on-surface min-h-11 inline-flex items-center transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Studi Kasus</a>
+          <a href="#verifikasi-box" class="font-headline text-label-lg text-primary min-h-11 inline-flex items-center transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Verifikasi Sertifikat</a>
+          <a href="#pimpinan" class="font-headline text-label-lg text-ink-secondary hover:text-on-surface min-h-11 inline-flex items-center transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Tentang Kami</a>
+        </nav>
+
+        <div class="hidden sm:flex items-center gap-gutter-md">
+          <a href="#verifikasi-box" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center min-h-11 px-5 py-2.5 rounded-sm bg-primary text-on-primary hover:bg-primary-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-headline text-label-lg whitespace-nowrap" data-design-text-token="label-lg">Rancang Program B2B</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 bg-surface-paper">
+
+      <!-- Page Header -->
+      <section class="bg-surface border-b border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin py-10 lg:py-14">
+          <div class="flex flex-col gap-4 max-w-3xl">
+            <div class="flex items-center gap-2 font-mono text-mono-index text-ink-muted uppercase">
+              <span>HOLDING</span>
+              <span aria-hidden="true">/</span>
+              <span class="text-primary">VERIFIKASI E-SERTIFIKAT</span>
+            </div>
+            <h1 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">
+              Portal Validasi Resmi E-Sertifikat Kompetensi &amp; Pelatihan
+            </h1>
+            <p class="font-body text-body-lg text-ink-secondary text-pretty">
+              Verifikasi keaslian sertifikat yang diterbitkan oleh Kibarnesia Holding maupun ketujuh mitra resmi. Data sensitif pribadi dilindungi sesuai kepatuhan UU PDP No. 27/2022.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Verification Workspace -->
+      <section id="verifikasi-box" class="py-10 lg:py-14">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+            <!-- Left Search & Sample Selector (5 Cols) -->
+            <div class="lg:col-span-5 bg-surface border border-outline rounded p-6 lg:p-8 flex flex-col gap-6">
+              <div class="flex flex-col gap-1.5 border-b border-outline pb-4">
+                <span class="font-mono text-mono-index text-primary uppercase" data-design-text-token="mono-index">PEMERIKSAAN KODE UNIK</span>
+                <h2 class="font-headline text-headline-md text-on-surface">Masukkan Kode Sertifikat</h2>
+              </div>
+
+              <form id="portal-verify-form" class="flex flex-col gap-4">
+                <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+                  <span class="font-headline text-label-lg text-on-surface" data-design-text-token="label-lg">Kode Verifikasi</span>
+                  <div class="relative flex items-center">
+                    <span class="material-symbols-outlined text-[18px] text-ink-muted absolute left-3.5 pointer-events-none" aria-hidden="true">verified_user</span>
+                    <input id="portal-cert-input" type="text" value="KBR-2025-XLSMART-001" placeholder="Masukkan kode unik sertifikat" class="w-full min-h-11 pl-10 pr-3.5 py-2.5 rounded-sm bg-surface border border-outline font-mono text-body-md text-on-surface placeholder:font-body placeholder:text-ink-muted focus:border-primary focus:ring-1 focus:ring-primary">
+                  </div>
+                  <span class="font-body text-label-sm text-ink-muted" data-design-text-token="label-sm">Kode tertera pada bagian bawah sertifikat atau hasil pindai QR Code.</span>
+                </label>
+
+                <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center min-h-11 px-5 py-2.5 rounded-sm bg-primary text-on-primary hover:bg-primary-hover transition-colors duration-state-change ease-state-change">
+                  <span class="font-headline text-label-lg whitespace-nowrap" data-design-text-token="label-lg">Periksa Keaslian</span>
+                </button>
+              </form>
+
+              <!-- Interactive State Switcher for Demo -->
+              <div class="pt-4 border-t border-outline flex flex-col gap-2.5">
+                <span class="font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">CONTOH KODE UJI PRATINJAU</span>
+                <div class="flex flex-wrap gap-2">
+                  <button type="button" data-sample-code="KBR-2025-XLSMART-001" class="sample-code-btn min-h-11 px-3 py-1.5 rounded-xs bg-surface-paper border border-outline hover:border-on-surface font-mono text-mono-index text-on-surface">
+                    Aktif (XLSMART)
+                  </button>
+                  <button type="button" data-sample-code="KBR-2025-REVOKED-009" class="sample-code-btn min-h-11 px-3 py-1.5 rounded-xs bg-surface-paper border border-outline hover:border-on-surface font-mono text-mono-index text-on-surface">
+                    Dicabut (Revoked)
+                  </button>
+                  <button type="button" data-sample-code="KBR-TIDAK-VALID" class="sample-code-btn min-h-11 px-3 py-1.5 rounded-xs bg-surface-paper border border-outline hover:border-on-surface font-mono text-mono-index text-on-surface">
+                    Tidak Ditemukan
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Verification Result Card (7 Cols) -->
+            <div class="lg:col-span-7 bg-surface border border-outline rounded p-6 lg:p-8 flex flex-col gap-6" id="portal-result-card">
+              <div class="flex flex-wrap items-center justify-between gap-4 border-b border-outline pb-4">
+                <div class="flex items-center gap-2.5">
+                  <span id="res-dot" class="inline-block w-2.5 h-2.5 rounded-full bg-success" aria-hidden="true"></span>
+                  <span id="res-status" class="font-mono text-mono-index text-success uppercase" data-design-text-token="mono-index">STATUS: AKTIF &amp; TERVERIFIKASI</span>
+                </div>
+                <span id="res-number" class="font-mono text-mono-index text-ink-muted tabular-nums" data-design-text-token="mono-index">NO: 042/KTC-KBR/XI/2025</span>
+              </div>
+
+              <div id="res-body" class="flex flex-col gap-6">
+                <div class="flex flex-col gap-1">
+                  <span class="font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">NAMA PENERIMA</span>
+                  <h3 id="res-recipient" class="font-headline text-headline-md text-on-surface">Rina Kusuma Wardani</h3>
+                  <span id="res-org" class="font-body text-body-md text-ink-secondary" data-design-text-token="body-md">Peserta Program UMKM Pontianak · Teman Pintar Indonesia</span>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 border-t border-outline">
+                  <div class="flex flex-col gap-1">
+                    <span class="font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">PROGRAM PELATIHAN</span>
+                    <span id="res-program" class="font-headline text-label-lg text-on-surface" data-design-text-token="label-lg">Digital Marketing &amp; Komunikasi Bisnis UMKM</span>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <span class="font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">SKEMA &amp; PILAR</span>
+                    <span id="res-scheme" class="font-body text-body-md text-on-surface" data-design-text-token="body-md">CSR Scholarship · Kibar Consulting</span>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <span class="font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">MITRA PENERBIT</span>
+                    <span id="res-issuer" class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Kibarnesia Holding HQ — Pontianak</span>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <span class="font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">TANGGAL TERBIT</span>
+                    <span id="res-date" class="font-mono text-body-md text-on-surface tabular-nums" data-design-text-token="body-md">14 November 2025</span>
+                  </div>
+                </div>
+
+                <div class="pt-4 border-t border-outline flex flex-wrap items-center justify-between gap-4">
+                  <span class="font-body text-label-sm text-ink-muted" data-design-text-token="label-sm">
+                    Catatan privasi: Nomor telepon dan email peserta tidak ditampilkan di halaman publik.
+                  </span>
+                  <button type="button" id="res-download-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 min-h-11 px-4 py-2 rounded-sm bg-surface text-on-surface border border-outline hover:border-on-surface transition-colors duration-state-change ease-state-change">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+                    <span class="font-headline text-label-lg whitespace-nowrap" data-design-text-token="label-lg">Unduh Salinan PDF</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Editorial Footer Monumental (Shared Shell) -->
+    <footer class="bg-surface text-on-surface border-t border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin py-12 lg:py-16">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-12 border-b border-outline">
+          <div class="md:col-span-5 flex flex-col gap-4">
+            <span class="font-headline text-headline-md text-on-surface">Kibarnesia Holding Company</span>
+            <p class="font-body text-body-md text-ink-secondary max-w-sm text-pretty">
+              Jl. Sejahtera 1 No. 21A, Bangka Belitung Darat, Kec. Pontianak Tenggara, Kota Pontianak, Kalimantan Barat 78124.
+            </p>
+            <div class="flex items-center gap-2 pt-1">
+              <span class="font-mono text-mono-index text-primary uppercase" data-design-text-token="mono-index">SMART WA RESMI:</span>
+              <a href="https://wa.me/6288210131313" class="font-mono text-mono-index text-on-surface hover:text-primary tabular-nums" data-design-text-token="mono-index">+62 882-1013-1313</a>
+            </div>
+          </div>
+
+          <div class="md:col-span-3 flex flex-col gap-3">
+            <span class="font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">4 PILAR BISNIS</span>
+            <ul class="flex flex-col gap-2 font-body text-body-md text-ink-secondary">
+              <li><a href="#pilar" class="hover:text-on-surface">Kibar Training Center</a></li>
+              <li><a href="#pilar" class="hover:text-on-surface">Sekolah Public Speaking</a></li>
+              <li><a href="#pilar" class="hover:text-on-surface">Kibar Consulting</a></li>
+              <li><a href="#pilar" class="hover:text-on-surface">Kibar Academy</a></li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-4 flex flex-col gap-3">
+            <span class="font-mono text-mono-index text-ink-muted uppercase" data-design-text-token="mono-index">LAYANAN &amp; EKOSISTEM</span>
+            <ul class="flex flex-col gap-2 font-body text-body-md text-ink-secondary">
+              <li><a href="#mitra" class="hover:text-on-surface">Direktori 7 Mitra &amp; Cabang</a></li>
+              <li><a href="#studi-kasus" class="hover:text-on-surface">Studi Kasus &amp; Dampak</a></li>
+              <li><a href="#verifikasi-box" class="hover:text-on-surface">Portal Verifikasi E-Sertifikat</a></li>
+              <li><a href="#estimasi" class="hover:text-on-surface">Estimasi Program B2B</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <span class="font-mono text-mono-index text-ink-muted uppercase tabular-nums" data-design-text-token="mono-index">© 2010—2026 KIBARNESIA HOLDING COMPANY</span>
+          <span class="font-body text-label-sm text-ink-muted" data-design-text-token="label-sm">Pontianak HQ · Ekosistem 4 Pilar &amp; 7 Mitra</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var certs = {
+        "KBR-2025-XLSMART-001": {
+          state: "active",
+          number: "NO: 042/KTC-KBR/XI/2025",
+          recipient: "Rina Kusuma Wardani",
+          org: "Peserta Program UMKM Pontianak · Teman Pintar Indonesia",
+          program: "Digital Marketing & Komunikasi Bisnis UMKM",
+          scheme: "CSR Scholarship · Kibar Consulting",
+          issuer: "Kibarnesia Holding HQ — Pontianak",
+          date: "14 November 2025"
+        },
+        "KBR-2025-REVOKED-009": {
+          state: "revoked",
+          number: "NO: 019/SPS-KBR/VIII/2025",
+          recipient: "Sertifikat Dinonaktifkan",
+          org: "Status kepesertaan dibatalkan oleh penerbit",
+          program: "Public Speaking Eksekutif Batch IV",
+          scheme: "Public Speaking · SPS by Kibarnesia",
+          issuer: "Kibarnesia Holding HQ — Pontianak",
+          date: "08 Agustus 2025"
+        }
+      };
+
+      function renderCode(raw) {
+        var code = (raw || "").trim().toUpperCase();
+        var data = certs[code];
+        var dot = document.getElementById("res-dot");
+        var status = document.getElementById("res-status");
+        var num = document.getElementById("res-number");
+        var dlBtn = document.getElementById("res-download-btn");
+
+        if (!data) {
+          dot.className = "inline-block w-2.5 h-2.5 rounded-full bg-error";
+          status.className = "font-mono text-mono-index text-error uppercase";
+          status.textContent = "STATUS: KODE TIDAK DITEMUKAN (404)";
+          num.textContent = "—";
+          document.getElementById("res-recipient").textContent = "Data Sertifikat Tidak Tersedia";
+          document.getElementById("res-org").textContent = "Periksa kembali penulisan kode atau hubungi tim administrasi Holding HQ.";
+          dlBtn.classList.add("hidden");
+          return;
+        }
+
+        if (data.state === "revoked") {
+          dot.className = "inline-block w-2.5 h-2.5 rounded-full bg-error";
+          status.className = "font-mono text-mono-index text-error uppercase";
+          status.textContent = "STATUS: DICABUT (REVOKED)";
+          dlBtn.classList.add("hidden");
+        } else {
+          dot.className = "inline-block w-2.5 h-2.5 rounded-full bg-success";
+          status.className = "font-mono text-mono-index text-success uppercase";
+          status.textContent = "STATUS: AKTIF & TERVERIFIKASI";
+          dlBtn.classList.remove("hidden");
+        }
+
+        num.textContent = data.number;
+        document.getElementById("res-recipient").textContent = data.recipient;
+        document.getElementById("res-org").textContent = data.org;
+        document.getElementById("res-program").textContent = data.program;
+        document.getElementById("res-scheme").textContent = data.scheme;
+        document.getElementById("res-issuer").textContent = data.issuer;
+        document.getElementById("res-date").textContent = data.date;
+      }
+
+      var form = document.getElementById("portal-verify-form");
+      if (form) {
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          renderCode(document.getElementById("portal-cert-input").value);
+        });
+      }
+
+      document.querySelectorAll(".sample-code-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var code = btn.getAttribute("data-sample-code");
+          document.getElementById("portal-cert-input").value = code;
+          renderCode(code);
+        });
+      });
+    })();
+  </script>
+
+
+
+</body></html>
