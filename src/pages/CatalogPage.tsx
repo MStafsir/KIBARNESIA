@@ -48,19 +48,24 @@ export function CatalogPage({ onNavigate }: CatalogPageProps) {
       <section className="bg-surface border-b border-outline">
         <div className="max-w-7xl mx-auto px-4 sm:px-gutter-lg lg:px-page-margin py-10 lg:py-14">
           <EditorialReveal className="flex flex-col gap-4 max-w-3xl">
-            <div className="flex items-center gap-2 font-mono text-mono-index text-ink-muted uppercase">
-              <button type="button" onClick={() => onNavigate('/')} className="hover:text-on-surface uppercase">
-                HOLDING
+            <div className="flex items-center gap-1.5 font-headline text-label-sm text-ink-muted">
+              <button type="button" onClick={() => onNavigate('/')} className="hover:text-on-surface">
+                Beranda
               </button>
-              <span aria-hidden="true">/</span>
-              <span className="text-primary">KATALOG PROGRAM</span>
+              <span className="material-symbols-outlined text-[16px]" aria-hidden="true">
+                chevron_right
+              </span>
+              <span className="text-primary-ink">Katalog Program</span>
             </div>
             <h1 className="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">
-              Direktori Pelatihan, Konsultasi &amp; Sertifikasi Kibarnesia
+              Direktori Pelatihan, Konsultasi, dan{' '}
+              <em className="font-display italic text-headline-accent-mobile lg:text-headline-accent text-primary-ink font-normal">
+                Sertifikasi
+              </em>
             </h1>
             <p className="font-body text-body-lg text-ink-secondary text-pretty">
               Telusuri seluruh program lintas empat pilar bisnis untuk kebutuhan korporasi, instansi pemerintah,
-              akademisi, dan pengembangan profesional. Klik kartu program untuk meninjau silabus terstruktur.
+              perguruan tinggi, dan pengembangan profesional. Pilih program untuk melihat silabus lengkap.
             </p>
           </EditorialReveal>
         </div>
@@ -71,10 +76,10 @@ export function CatalogPage({ onNavigate }: CatalogPageProps) {
         <div className="max-w-7xl mx-auto px-4 sm:px-gutter-lg lg:px-page-margin py-6">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-4 items-end">
             <label className="md:col-span-5 flex flex-col gap-1.5">
-              <span className="font-mono text-mono-index text-ink-muted uppercase">CARI PROGRAM</span>
+              <span className="font-headline text-label-sm text-ink-muted">Cari Program</span>
               <div className="relative flex items-center">
                 <span
-                  className="material-symbols-outlined text-[18px] text-ink-muted absolute left-3.5 pointer-events-none"
+                  className="material-symbols-outlined text-[18px] text-ink-muted absolute left-4 pointer-events-none"
                   aria-hidden="true"
                 >
                   search
@@ -83,38 +88,38 @@ export function CatalogPage({ onNavigate }: CatalogPageProps) {
                   type="search"
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder="Cari topik pelatihan, public speaking, BNSP, XLSMART..."
-                  className="w-full min-h-11 pl-10 pr-3.5 py-2 rounded-sm bg-surface border border-outline text-body-md text-on-surface placeholder:text-ink-muted focus:border-primary focus:ring-1 focus:ring-primary"
+                  placeholder="Cari topik pelatihan, public speaking, BNSP, atau CSR"
+                  className="w-full min-h-11 pl-11 pr-4 py-2 rounded-full bg-surface-paper border border-outline text-body-md text-on-surface placeholder:text-ink-muted focus:border-primary focus:ring-1 focus:ring-primary"
                 />
               </div>
             </label>
 
             <label className="md:col-span-4 flex flex-col gap-1.5">
-              <span className="font-mono text-mono-index text-ink-muted uppercase">PILAR UNIT BISNIS</span>
+              <span className="font-headline text-label-sm text-ink-muted">Pilar Bisnis</span>
               <select
                 value={pillarFilter}
                 onChange={(e) => setPillarFilter(e.target.value as typeof pillarFilter)}
-                className="min-h-11 pl-3.5 pr-9 py-2 rounded-sm bg-surface border border-outline text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary"
+                className="min-h-11 pl-4 pr-9 py-2 rounded-full bg-surface-paper border border-outline text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary"
               >
-                <option value="all">Semua Pilar (04)</option>
-                <option value="ktc">Kibar Training Center (KTC)</option>
-                <option value="sps">Sekolah Public Speaking (SPS)</option>
+                <option value="all">Semua Pilar</option>
+                <option value="ktc">Kibar Training Center</option>
+                <option value="sps">Sekolah Public Speaking</option>
                 <option value="consulting">Kibar Consulting</option>
                 <option value="academy">Kibar Academy</option>
               </select>
             </label>
 
             <label className="md:col-span-3 flex flex-col gap-1.5">
-              <span className="font-mono text-mono-index text-ink-muted uppercase">FORMAT</span>
+              <span className="font-headline text-label-sm text-ink-muted">Format</span>
               <select
                 value={formatFilter}
                 onChange={(e) => setFormatFilter(e.target.value as typeof formatFilter)}
-                className="min-h-11 pl-3.5 pr-9 py-2 rounded-sm bg-surface border border-outline text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary"
+                className="min-h-11 pl-4 pr-9 py-2 rounded-full bg-surface-paper border border-outline text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary"
               >
                 <option value="all">Semua Format</option>
-                <option value="in_house">In-House B2B</option>
-                <option value="public_class">Public Class</option>
-                <option value="consulting">Konsultasi / CSR</option>
+                <option value="in_house">Pelatihan Internal</option>
+                <option value="public_class">Kelas Terbuka</option>
+                <option value="consulting">Konsultasi dan CSR</option>
                 <option value="certification">Sertifikasi</option>
               </select>
             </label>
@@ -126,16 +131,16 @@ export function CatalogPage({ onNavigate }: CatalogPageProps) {
       <section className="py-10 lg:py-14">
         <div className="max-w-7xl mx-auto px-4 sm:px-gutter-lg lg:px-page-margin">
           <div className="flex items-center justify-between mb-6">
-            <span className="font-mono text-mono-index text-ink-muted uppercase tabular-nums">
-              MENAMPILKAN {filteredPrograms.length} PROGRAM
+            <span className="font-body text-label-sm text-ink-muted tabular-nums">
+              Menampilkan {filteredPrograms.length} program
             </span>
             {hasActiveFilter && (
               <button
                 type="button"
                 onClick={handleReset}
-                className="font-mono text-mono-index text-primary hover:underline min-h-11 px-2"
+                className="px-4 py-1.5 rounded-full bg-surface border border-outline font-headline text-label-sm text-primary-ink hover:border-primary-ink/50 transition-colors"
               >
-                RESET FILTER
+                Atur Ulang Filter
               </button>
             )}
           </div>
@@ -151,11 +156,13 @@ export function CatalogPage({ onNavigate }: CatalogPageProps) {
                     animate={{ opacity: 1, y: 0 }}
                     exit={shouldReduce ? { opacity: 1 } : { opacity: 0, scale: 0.98 }}
                     transition={{ duration: 0.28, ease: SWISS_EASE }}
-                    className="bg-surface border border-outline hover:border-on-surface/50 rounded p-6 flex flex-col justify-between gap-6 transition-colors"
+                    className="bg-surface border border-outline hover:border-on-surface/40 rounded-3xl p-6 flex flex-col justify-between gap-6 transition-colors"
                   >
                     <div className="flex flex-col gap-3">
-                      <header className="flex flex-col gap-1">
-                        <span className="font-mono text-mono-index text-primary uppercase">{item.kicker}</span>
+                      <header className="flex flex-col gap-1.5">
+                        <span className="self-start px-3 py-1 rounded-full bg-primary-tint text-on-primary-tint font-headline text-label-sm">
+                          {item.kicker}
+                        </span>
                         <h2 className="font-headline text-title-lg text-on-surface">{item.title}</h2>
                         <p className="font-body text-label-sm text-ink-muted">{item.meta}</p>
                       </header>
@@ -163,24 +170,24 @@ export function CatalogPage({ onNavigate }: CatalogPageProps) {
                       <button
                         type="button"
                         onClick={() => setSelectedProgram(item)}
-                        className="self-start inline-flex items-center gap-1 font-mono text-mono-index text-ink-secondary hover:text-primary uppercase pt-1"
+                        className="self-start inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-paper border border-outline font-headline text-label-sm text-ink-secondary hover:text-primary-ink hover:border-primary-ink/40 transition-colors"
                       >
-                        <span>Lihat Silabus ({item.syllabus.length} Modul)</span>
-                        <span className="material-symbols-outlined text-[15px]" aria-hidden="true">
+                        <span>Lihat Silabus</span>
+                        <span className="material-symbols-outlined text-[16px]" aria-hidden="true">
                           open_in_full
                         </span>
                       </button>
                     </div>
                     <footer className="pt-4 border-t border-outline flex items-center justify-between gap-3">
-                      <span className="font-mono text-mono-index text-ink-muted">{item.footerTag}</span>
+                      <span className="font-body text-label-sm text-ink-muted">{item.footerTag}</span>
                       {item.actionType === 'wa' ? (
                         <a
-                          href={buildSmartWaUrl(`Halo Kibarnesia, info jadwal ${item.title}.`)}
+                          href={buildSmartWaUrl(`Halo Kibarnesia, kami ingin mengetahui jadwal ${item.title}.`)}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1.5 font-headline text-label-lg text-primary hover:text-primary-hover min-h-11"
+                          className="inline-flex items-center gap-1.5 font-headline text-label-lg text-primary-ink hover:underline min-h-11"
                         >
-                          <span>Daftar via WA</span>
+                          <span>Daftar via WhatsApp</span>
                           <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
                             arrow_outward
                           </span>
@@ -189,9 +196,9 @@ export function CatalogPage({ onNavigate }: CatalogPageProps) {
                         <button
                           type="button"
                           onClick={() => onNavigate('/verifikasi')}
-                          className="inline-flex items-center gap-1.5 font-headline text-label-lg text-primary hover:text-primary-hover min-h-11"
+                          className="inline-flex items-center gap-1.5 font-headline text-label-lg text-primary-ink hover:underline min-h-11"
                         >
-                          <span>Cek E-Sertifikat</span>
+                          <span>Cek Sertifikat</span>
                           <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
                             arrow_forward
                           </span>
@@ -200,7 +207,7 @@ export function CatalogPage({ onNavigate }: CatalogPageProps) {
                         <button
                           type="button"
                           onClick={() => onNavigate(`/estimasi?pilar=${item.pillarId}`)}
-                          className="inline-flex items-center gap-1.5 font-headline text-label-lg text-primary hover:text-primary-hover min-h-11"
+                          className="inline-flex items-center gap-1.5 font-headline text-label-lg text-primary-ink hover:underline min-h-11"
                         >
                           <span>Hitung Estimasi</span>
                           <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
@@ -214,20 +221,22 @@ export function CatalogPage({ onNavigate }: CatalogPageProps) {
               </AnimatePresence>
             </motion.div>
           ) : (
-            <div className="bg-surface border border-outline rounded p-12 text-center flex flex-col items-center gap-3">
-              <span className="font-mono text-mono-index text-primary uppercase">TIDAK ADA HASIL</span>
+            <div className="bg-surface border border-outline rounded-3xl p-12 text-center flex flex-col items-center gap-3">
+              <span className="px-3 py-1 rounded-full bg-primary-tint text-on-primary-tint font-headline text-label-sm">
+                Tidak Ada Hasil
+              </span>
               <h3 className="font-headline text-title-lg text-on-surface">
                 Program yang Anda cari belum ditemukan
               </h3>
               <p className="font-body text-body-md text-ink-secondary max-w-md">
-                Coba ubah kata kunci pencarian atau reset filter pilar untuk melihat seluruh program Kibarnesia.
+                Coba ubah kata kunci pencarian atau atur ulang filter pilar untuk melihat seluruh program Kibarnesia.
               </p>
               <button
                 type="button"
                 onClick={handleReset}
-                className="mt-2 min-h-11 px-5 py-2.5 rounded-sm bg-primary text-on-primary font-headline text-label-lg"
+                className="mt-2 min-h-11 px-6 py-2.5 rounded-full bg-primary text-on-primary hover:bg-primary-hover font-headline text-label-lg transition-colors"
               >
-                Reset Semua Filter
+                Atur Ulang Filter
               </button>
             </div>
           )}
@@ -254,11 +263,13 @@ export function CatalogPage({ onNavigate }: CatalogPageProps) {
               exit={shouldReduce ? { opacity: 1 } : { opacity: 0, y: 10, scale: 0.98 }}
               transition={{ duration: 0.24, ease: SWISS_EASE }}
               onClick={(e: React.MouseEvent) => e.stopPropagation()}
-              className="w-full max-w-2xl bg-surface border border-outline rounded shadow-2xl overflow-hidden max-h-[90vh] flex flex-col"
+              className="w-full max-w-2xl bg-surface border border-outline rounded-3xl shadow-2xl overflow-hidden max-h-[90vh] flex flex-col"
             >
               <div className="px-6 py-5 border-b border-outline flex items-start justify-between gap-4">
-                <div className="flex flex-col gap-1">
-                  <span className="font-mono text-mono-index text-primary uppercase">{selectedProgram.kicker}</span>
+                <div className="flex flex-col gap-1.5">
+                  <span className="self-start px-3 py-1 rounded-full bg-primary-tint text-on-primary-tint font-headline text-label-sm">
+                    {selectedProgram.kicker}
+                  </span>
                   <h2 className="font-headline text-headline-md text-on-surface">{selectedProgram.title}</h2>
                   <span className="font-body text-label-sm text-ink-muted">{selectedProgram.meta}</span>
                 </div>
@@ -266,7 +277,7 @@ export function CatalogPage({ onNavigate }: CatalogPageProps) {
                   type="button"
                   onClick={() => setSelectedProgram(null)}
                   aria-label="Tutup silabus"
-                  className="min-h-11 min-w-11 inline-flex items-center justify-center rounded-sm border border-outline hover:border-on-surface shrink-0"
+                  className="w-11 h-11 inline-flex items-center justify-center rounded-full border border-outline bg-surface-paper hover:border-on-surface/40 shrink-0 transition-colors"
                 >
                   <span className="material-symbols-outlined text-[20px]" aria-hidden="true">
                     close
@@ -276,20 +287,20 @@ export function CatalogPage({ onNavigate }: CatalogPageProps) {
 
               <div className="p-6 overflow-y-auto flex flex-col gap-6">
                 <div className="flex flex-col gap-1">
-                  <span className="font-mono text-mono-index text-ink-muted uppercase">AUDIENS TARGET</span>
+                  <span className="font-headline text-label-sm text-ink-muted">Target Peserta</span>
                   <p className="font-body text-body-md text-on-surface">{selectedProgram.targetAudience}</p>
                 </div>
 
                 <div className="flex flex-col gap-3 pt-4 border-t border-outline">
-                  <span className="font-mono text-mono-index text-primary uppercase">STRUKTUR SILABUS</span>
+                  <span className="font-headline text-label-sm text-primary-ink">Materi Pelatihan</span>
                   <ol className="flex flex-col gap-2.5">
                     {selectedProgram.syllabus.map((mod, idx) => (
                       <li
                         key={mod}
-                        className="flex items-start gap-3 p-3 bg-surface-paper border border-outline rounded-xs"
+                        className="flex items-start gap-3 p-3.5 bg-surface-paper border border-outline rounded-2xl"
                       >
-                        <span className="font-mono text-mono-index text-primary tabular-nums pt-0.5">
-                          0{idx + 1}
+                        <span className="w-6 h-6 rounded-full bg-primary-tint text-on-primary-tint font-headline text-label-sm tabular-nums flex items-center justify-center shrink-0">
+                          {idx + 1}
                         </span>
                         <span className="font-body text-body-md text-on-surface">{mod}</span>
                       </li>
@@ -298,12 +309,12 @@ export function CatalogPage({ onNavigate }: CatalogPageProps) {
                 </div>
 
                 <div className="flex flex-col gap-2 pt-4 border-t border-outline">
-                  <span className="font-mono text-mono-index text-ink-muted uppercase">KELUARAN &amp; DOKUMENTASI</span>
-                  <ul className="flex flex-col gap-1.5">
+                  <span className="font-headline text-label-sm text-ink-muted">Hasil dan Dokumentasi</span>
+                  <ul className="flex flex-col gap-2">
                     {selectedProgram.outcomes.map((out) => (
-                      <li key={out} className="flex items-start gap-2 font-body text-label-sm text-ink-secondary">
-                        <span className="material-symbols-outlined text-[16px] text-primary shrink-0 mt-0.5" aria-hidden="true">
-                          check
+                      <li key={out} className="flex items-start gap-2.5 font-body text-label-sm text-ink-secondary">
+                        <span className="material-symbols-outlined text-[16px] text-primary-ink shrink-0 mt-0.5" aria-hidden="true">
+                          check_circle
                         </span>
                         <span>{out}</span>
                       </li>
@@ -316,7 +327,7 @@ export function CatalogPage({ onNavigate }: CatalogPageProps) {
                 <button
                   type="button"
                   onClick={() => setSelectedProgram(null)}
-                  className="min-h-11 px-4 py-2 rounded-sm border border-outline bg-surface font-headline text-label-lg text-on-surface hover:border-on-surface"
+                  className="min-h-11 px-5 py-2 rounded-full border border-outline bg-surface font-headline text-label-lg text-on-surface hover:border-on-surface/40 transition-colors"
                 >
                   Tutup
                 </button>
@@ -327,9 +338,9 @@ export function CatalogPage({ onNavigate }: CatalogPageProps) {
                     setSelectedProgram(null);
                     onNavigate(`/estimasi?pilar=${pId}`);
                   }}
-                  className="inline-flex items-center gap-2 min-h-11 px-5 py-2.5 rounded-sm bg-primary text-on-primary hover:bg-primary-hover font-headline text-label-lg"
+                  className="inline-flex items-center gap-2 min-h-11 px-6 py-2.5 rounded-full bg-primary text-on-primary hover:bg-primary-hover font-headline text-label-lg transition-colors"
                 >
-                  <span>Ajukan Proposal Program Ini</span>
+                  <span>Ajukan Proposal Program</span>
                   <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
                     arrow_forward
                   </span>

@@ -33,7 +33,7 @@ export function calculateB2BEstimate(input: EstimateInput): EstimateOutput {
   return {
     low,
     high,
-    formattedRange: `${formatIdr(low)} — ${formatIdr(high)}`,
+    formattedRange: `${formatIdr(low)} hingga ${formatIdr(high)}`,
     formatMultiplier,
   };
 }

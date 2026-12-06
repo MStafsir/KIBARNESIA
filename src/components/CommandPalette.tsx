@@ -45,43 +45,43 @@ export function CommandPalette({ open, onClose, onNavigate }: CommandPaletteProp
       {
         id: 'nav-home',
         group: 'Halaman Utama',
-        title: 'Beranda Holding Kibarnesia',
-        subtitle: '4 Pilar Bisnis, 7 Mitra, Kronik 16 Tahun & Pimpinan',
+        title: 'Beranda Kibarnesia',
+        subtitle: 'Empat pilar bisnis, jaringan mitra, perjalanan, dan kepemimpinan',
         action: () => onNavigate('/'),
       },
       {
         id: 'nav-catalog',
         group: 'Halaman Utama',
-        title: 'Katalog Program & Silabus',
-        subtitle: 'Telusuri program In-House B2B, Public Speaking, CSR & BNSP',
+        title: 'Katalog Program dan Silabus',
+        subtitle: 'Program korporasi, kelas public speaking, konsultasi CSR, dan sertifikasi',
         action: () => onNavigate('/katalog'),
       },
       {
         id: 'nav-estimator',
         group: 'Halaman Utama',
-        title: 'Kalkulator Estimasi Program B2B',
-        subtitle: 'Susun brief RFP terstruktur & terhubung ke Smart WhatsApp',
+        title: 'Estimasi Program Korporat',
+        subtitle: 'Rancang kebutuhan pelatihan dan konsultasikan melalui WhatsApp',
         action: () => onNavigate('/estimasi'),
       },
       {
         id: 'nav-verify',
         group: 'Halaman Utama',
-        title: 'Portal Verifikasi E-Sertifikat',
-        subtitle: 'Validasi kode unik sertifikat pelatihan & kompetensi (UU PDP)',
+        title: 'Portal Verifikasi Sertifikat',
+        subtitle: 'Validasi keaslian kode sertifikat pelatihan dan kompetensi',
         action: () => onNavigate('/verifikasi'),
       },
       {
         id: 'nav-admin',
         group: 'Halaman Utama',
-        title: 'Panel Admin CMS Multi-Mitra',
-        subtitle: 'Kelola leads CRM, 7 mitra, e-sertifikat & audit log',
+        title: 'Portal Admin',
+        subtitle: 'Pengelolaan klien, jaringan mitra, sertifikat, dan catatan aktivitas',
         action: () => onNavigate('/admin/login'),
       },
     ];
 
     const pillarItems: CommandItem[] = PILLARS.map((p) => ({
       id: `pillar-${p.id}`,
-      group: '4 Pilar Bisnis',
+      group: 'Pilar Bisnis',
       title: p.fullName,
       subtitle: p.subtitle,
       action: () => onNavigate(`/estimasi?pilar=${p.id}`),
@@ -89,9 +89,9 @@ export function CommandPalette({ open, onClose, onNavigate }: CommandPaletteProp
 
     const caseItems: CommandItem[] = CASE_STUDIES.map((cs) => ({
       id: `case-${cs.slug}`,
-      group: 'Studi Kasus Terverifikasi',
+      group: 'Studi Kasus',
       title: cs.title,
-      subtitle: `${cs.client} · ${cs.dateDisplay}`,
+      subtitle: `${cs.client}, ${cs.dateDisplay}`,
       action: () => onNavigate(`/studi-kasus/${cs.slug}`),
     }));
 
@@ -99,7 +99,7 @@ export function CommandPalette({ open, onClose, onNavigate }: CommandPaletteProp
       id: `prog-${prog.id}`,
       group: 'Program Pelatihan',
       title: prog.title,
-      subtitle: `${prog.kicker} · ${prog.meta}`,
+      subtitle: `${prog.kicker}, ${prog.meta}`,
       action: () => onNavigate('/katalog'),
     }));
 
@@ -154,10 +154,10 @@ export function CommandPalette({ open, onClose, onNavigate }: CommandPaletteProp
             exit={{ opacity: 0, y: -8, scale: 0.98 }}
             transition={{ duration: 0.22, ease: SWISS_EASE }}
             onClick={(e: React.MouseEvent) => e.stopPropagation()}
-            className="w-full max-w-2xl bg-surface border border-outline rounded shadow-2xl overflow-hidden flex flex-col"
+            className="w-full max-w-2xl bg-surface border border-outline rounded-3xl shadow-2xl overflow-hidden flex flex-col"
           >
-            <div className="px-4 py-3 border-b border-outline flex items-center gap-3">
-              <span className="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">
+            <div className="px-5 py-3.5 border-b border-outline flex items-center gap-3">
+              <span className="material-symbols-outlined text-[20px] text-primary-ink" aria-hidden="true">
                 search
               </span>
               <input
@@ -165,16 +165,16 @@ export function CommandPalette({ open, onClose, onNavigate }: CommandPaletteProp
                 type="text"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Cari program, studi kasus XLSMART, Imigrasi, verifikasi sertifikat..."
+                placeholder="Cari program, studi kasus, atau verifikasi sertifikat"
                 className="flex-1 bg-transparent border-0 text-body-md text-on-surface placeholder:text-ink-muted focus:ring-0 focus:outline-none py-1"
               />
               <button
                 type="button"
                 onClick={onClose}
                 aria-label="Tutup pencarian cepat"
-                className="px-2 py-1 rounded-xs border border-outline font-mono text-mono-index text-ink-muted hover:text-on-surface"
+                className="px-3.5 py-1.5 rounded-full border border-outline font-headline text-label-sm text-ink-muted hover:text-on-surface hover:border-on-surface/40 transition-colors"
               >
-                ESC
+                Tutup
               </button>
             </div>
 
@@ -188,7 +188,7 @@ export function CommandPalette({ open, onClose, onNavigate }: CommandPaletteProp
                     className="w-full text-left px-5 py-3.5 hover:bg-surface-paper flex items-center justify-between gap-4 transition-colors"
                   >
                     <div className="flex flex-col gap-0.5 min-w-0">
-                      <span className="font-mono text-mono-index text-primary uppercase">{item.group}</span>
+                      <span className="font-headline text-label-sm text-primary-ink">{item.group}</span>
                       <span className="font-headline text-label-lg text-on-surface truncate">{item.title}</span>
                       <span className="font-body text-label-sm text-ink-secondary truncate">{item.subtitle}</span>
                     </div>
@@ -201,17 +201,16 @@ export function CommandPalette({ open, onClose, onNavigate }: CommandPaletteProp
                 <div className="p-8 text-center flex flex-col gap-1">
                   <span className="font-headline text-label-lg text-on-surface">Tidak ditemukan hasil</span>
                   <span className="font-body text-label-sm text-ink-secondary">
-                    Coba kata kunci seperti "XLSMART", "Imigrasi", "BNSP", atau "Estimasi".
+                    Coba kata kunci seperti XLSMART, Imigrasi, BNSP, atau Estimasi.
                   </span>
                 </div>
               )}
             </div>
 
             <div className="px-5 py-2.5 bg-surface-paper border-t border-outline flex items-center justify-between">
-              <span className="font-mono text-mono-index text-ink-muted uppercase">
-                INDEKS NAVIGASI KIBARNESIA HOLDING
+              <span className="font-body text-label-sm text-ink-muted">
+                Navigasi Cepat Kibarnesia
               </span>
-              <span className="font-mono text-mono-index text-ink-muted">CTRL + K</span>
             </div>
           </motion.div>
         </motion.div>

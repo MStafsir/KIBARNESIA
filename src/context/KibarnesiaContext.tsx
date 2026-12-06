@@ -13,6 +13,7 @@ import {
 import { lookupCertificate } from '../utils/kibarnesiaLogic';
 
 export type AdminRole = 'super_admin' | 'branch_admin';
+export type ThemeMode = 'light' | 'dark';
 
 export interface AdminSession {
   email: string;
@@ -30,6 +31,9 @@ interface KibarnesiaState {
 }
 
 interface KibarnesiaContextValue extends KibarnesiaState {
+  theme: ThemeMode;
+  toggleTheme: () => void;
+  setTheme: (mode: ThemeMode) => void;
   activePartnerCount: number;
   addLead: (lead: Omit<B2BLead, 'id' | 'status' | 'createdAt'>) => B2BLead;
   updateLeadStatus: (leadId: string, status: LeadStatus) => void;
@@ -44,7 +48,21 @@ interface KibarnesiaContextValue extends KibarnesiaState {
   findCertificate: (code: string) => CertificateRecord | undefined;
 }
 
-const STORAGE_KEY = 'kibarnesia_holding_cms_v2';
+const STORAGE_KEY = 'kibarnesia_holding_cms_v3';
+const THEME_STORAGE_KEY = 'kibarnesia_theme';
+
+function loadInitialTheme(): ThemeMode {
+  try {
+    const saved = window.localStorage.getItem(THEME_STORAGE_KEY);
+    if (saved === 'dark' || saved === 'light') return saved;
+    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+      return 'dark';
+    }
+  } catch {
+    // Ignore storage errors
+  }
+  return 'light';
+}
 
 const defaultState: KibarnesiaState = {
   partners: INITIAL_PARTNERS,
@@ -85,6 +103,19 @@ const KibarnesiaContext = createContext<KibarnesiaContextValue | null>(null);
 
 export function KibarnesiaProvider({ children }: { children: React.ReactNode }) {
   const [state, setState] = useState<KibarnesiaState>(loadInitialState);
+  const [theme, setThemeState] = useState<ThemeMode>(loadInitialTheme);
+
+  useEffect(() => {
+    try {
+      document.documentElement.classList.toggle('dark', theme === 'dark');
+      window.localStorage.setItem(THEME_STORAGE_KEY, theme);
+    } catch {
+      // Ignore storage errors
+    }
+  }, [theme]);
+
+  const setTheme = (mode: ThemeMode) => setThemeState(mode);
+  const toggleTheme = () => setThemeState((prev) => (prev === 'dark' ? 'light' : 'dark'));
 
   useEffect(() => {
     try {
@@ -105,7 +136,7 @@ export function KibarnesiaProvider({ children }: { children: React.ReactNode }) 
           action,
           detail,
           dateLabel: formatShortDateId(),
-          actor: prev.adminSession?.role || 'system',
+          actor: prev.adminSession?.role === 'branch_admin' ? 'Admin Mitra' : 'Admin Pusat',
         },
         ...prev.auditLogs,
       ].slice(0, 20),
@@ -125,10 +156,10 @@ export function KibarnesiaProvider({ children }: { children: React.ReactNode }) 
       auditLogs: [
         {
           id: `log-${Date.now()}`,
-          action: 'submit_b2b_rfp',
-          detail: `${newLead.organization} (${newLead.participants} peserta)`,
+          action: 'Pengajuan Program B2B',
+          detail: `${newLead.organization}, ${newLead.participants} peserta`,
           dateLabel: formatShortDateId(),
-          actor: 'public_estimator',
+          actor: 'Formulir Publik',
         },
         ...prev.auditLogs,
       ].slice(0, 20),
@@ -148,10 +179,10 @@ export function KibarnesiaProvider({ children }: { children: React.ReactNode }) 
           ? [
               {
                 id: `log-${Date.now()}`,
-                action: 'update_lead_status',
-                detail: `${target.organization} -> ${statusLabel}`,
+                action: 'Pembaruan Status Klien',
+                detail: `${target.organization} menjadi ${statusLabel}`,
                 dateLabel: formatShortDateId(),
-                actor: prev.adminSession?.role || 'super_admin',
+                actor: prev.adminSession?.role === 'branch_admin' ? 'Admin Mitra' : 'Admin Pusat',
               },
               ...prev.auditLogs,
             ].slice(0, 20)
@@ -171,10 +202,10 @@ export function KibarnesiaProvider({ children }: { children: React.ReactNode }) 
           ? [
               {
                 id: `log-${Date.now()}`,
-                action: 'update_partner_cms',
-                detail: `Mitra #${partnerId} (${updated.name}) -> ${updated.status}`,
+                action: 'Pembaruan Data Mitra',
+                detail: `${updated.name} diperbarui menjadi ${updated.status === 'AKTIF' ? 'Aktif' : 'Persiapan'}`,
                 dateLabel: formatShortDateId(),
-                actor: prev.adminSession?.role || 'super_admin',
+                actor: prev.adminSession?.role === 'branch_admin' ? 'Admin Mitra' : 'Admin Pusat',
               },
               ...prev.auditLogs,
             ].slice(0, 20)
@@ -198,10 +229,10 @@ export function KibarnesiaProvider({ children }: { children: React.ReactNode }) 
       auditLogs: [
         {
           id: `log-${Date.now()}`,
-          action: 'issue_certificate',
+          action: 'Penerbitan Sertifikat',
           detail: `${normalizedCode} diterbitkan untuk ${record.recipient}`,
           dateLabel: formatShortDateId(),
-          actor: prev.adminSession?.role || 'super_admin',
+          actor: prev.adminSession?.role === 'branch_admin' ? 'Admin Mitra' : 'Admin Pusat',
         },
         ...prev.auditLogs,
       ].slice(0, 20),
@@ -224,10 +255,10 @@ export function KibarnesiaProvider({ children }: { children: React.ReactNode }) 
         auditLogs: [
           {
             id: `log-${Date.now()}`,
-            action: 'bulk_import_certificates',
-            detail: `${normalizedRows.length} sertifikat baru diterbitkan via impor`,
+            action: 'Impor Sertifikat Massal',
+            detail: `${normalizedRows.length} sertifikat baru diterbitkan`,
             dateLabel: formatShortDateId(),
-            actor: prev.adminSession?.role || 'super_admin',
+            actor: prev.adminSession?.role === 'branch_admin' ? 'Admin Mitra' : 'Admin Pusat',
           },
           ...prev.auditLogs,
         ].slice(0, 20),
@@ -250,10 +281,10 @@ export function KibarnesiaProvider({ children }: { children: React.ReactNode }) 
           ? [
               {
                 id: `log-${Date.now()}`,
-                action: 'toggle_certificate_status',
-                detail: `${upper} -> ${updated.state === 'active' ? 'AKTIF' : 'REVOKED'}`,
+                action: 'Perubahan Status Sertifikat',
+                detail: `${upper} diubah menjadi ${updated.state === 'active' ? 'Aktif' : 'Nonaktif'}`,
                 dateLabel: formatShortDateId(),
-                actor: prev.adminSession?.role || 'super_admin',
+                actor: prev.adminSession?.role === 'branch_admin' ? 'Admin Mitra' : 'Admin Pusat',
               },
               ...prev.auditLogs,
             ].slice(0, 20)
@@ -277,10 +308,10 @@ export function KibarnesiaProvider({ children }: { children: React.ReactNode }) 
       auditLogs: [
         {
           id: `log-${Date.now()}`,
-          action: 'admin_login',
-          detail: `${session.email} (${session.role}) masuk ke CMS`,
+          action: 'Masuk Portal Admin',
+          detail: `${session.email} masuk ke panel pengelola`,
           dateLabel: formatShortDateId(),
-          actor: session.role,
+          actor: session.role === 'branch_admin' ? 'Admin Mitra' : 'Admin Pusat',
         },
         ...prev.auditLogs,
       ].slice(0, 20),
@@ -317,6 +348,9 @@ export function KibarnesiaProvider({ children }: { children: React.ReactNode }) 
     <KibarnesiaContext.Provider
       value={{
         ...state,
+        theme,
+        toggleTheme,
+        setTheme,
         activePartnerCount,
         addLead,
         updateLeadStatus,

@@ -15,13 +15,13 @@ export function ResilientImage({ src, alt, className = '', fallbackLabel }: Resi
       <div
         role="img"
         aria-label={alt}
-        className={`flex flex-col items-center justify-center bg-surface-paper border border-outline p-6 text-center gap-2 ${className}`}
+        className={`flex flex-col items-center justify-center bg-surface-paper border border-outline rounded-2xl p-6 text-center gap-2 ${className}`}
       >
-        <span className="material-symbols-outlined text-[28px] text-primary" aria-hidden="true">
+        <span className="material-symbols-outlined text-[28px] text-primary-ink" aria-hidden="true">
           corporate_fare
         </span>
-        <span className="font-mono text-mono-index text-ink-muted uppercase">
-          {fallbackLabel || 'DOKUMENTASI KIBARNESIA'}
+        <span className="font-headline text-label-sm text-ink-muted">
+          {fallbackLabel || 'Dokumentasi Kibarnesia'}
         </span>
         <span className="font-body text-label-sm text-ink-secondary max-w-xs">{alt}</span>
       </div>
