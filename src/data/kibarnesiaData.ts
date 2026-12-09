@@ -990,7 +990,36 @@ export const OFFICIAL_CHANNELS = {
   instagram: '@kibarnesia',
   website: 'www.kibarnesia.com',
   address: 'Jl. Sejahtera 1 No. 21A, Bangka Belitung Darat, Kec. Pontianak Tenggara, Kota Pontianak, Kalimantan Barat 78124',
+  plusCode: 'W992+8G · Satelit',
+  coordinates: {
+    lat: -0.0816623,
+    lng: 109.3513263,
+  },
+  googleMapsUrl:
+    'https://www.google.com/maps/place/Kibarnesia/@-0.0816623,109.3513263,17z/data=!3m1!4b1!4m6!3m5!1s0x64ffb423ef8e0793:0x22e846e0870621d3!8m2!3d-0.0816623!4d109.3513263!16s%2Fg%2F11v60q572v',
+  googleMapsDirectionsUrl:
+    'https://www.google.com/maps/dir/?api=1&destination=-0.0816623,109.3513263',
+  googleMapsSatelliteEmbedUrl:
+    'https://maps.google.com/maps?q=-0.0816623,109.3513263&t=k&z=18&ie=UTF8&iwloc=&output=embed',
 };
+
+export function buildGoogleMapsLinks(address: string, isHeadquarters = false) {
+  if (isHeadquarters) {
+    return {
+      mapsUrl: OFFICIAL_CHANNELS.googleMapsUrl,
+      directionsUrl: OFFICIAL_CHANNELS.googleMapsDirectionsUrl,
+      satelliteEmbedUrl: OFFICIAL_CHANNELS.googleMapsSatelliteEmbedUrl,
+      badgeLabel: OFFICIAL_CHANNELS.plusCode,
+    };
+  }
+  const encoded = encodeURIComponent(address);
+  return {
+    mapsUrl: `https://www.google.com/maps/search/?api=1&query=${encoded}`,
+    directionsUrl: `https://www.google.com/maps/dir/?api=1&destination=${encoded}`,
+    satelliteEmbedUrl: `https://maps.google.com/maps?q=${encoded}&t=k&z=17&ie=UTF8&iwloc=&output=embed`,
+    badgeLabel: 'Citra Satelit',
+  };
+}
 
 export const SMART_WA_NUMBER = OFFICIAL_CHANNELS.whatsappPrimary;
 export const SMART_WA_DISPLAY = OFFICIAL_CHANNELS.whatsappPrimaryDisplay;

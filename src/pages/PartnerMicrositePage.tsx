@@ -1,8 +1,9 @@
 import { useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import { EditorialReveal, SWISS_EASE } from '../components/MotionPrimitives';
+import { SatelliteMapCard } from '../components/SatelliteMapCard';
 import { useKibarnesia } from '../context/KibarnesiaContext';
-import { buildSmartWaUrl } from '../data/kibarnesiaData';
+import { buildGoogleMapsLinks, buildSmartWaUrl } from '../data/kibarnesiaData';
 
 interface PartnerMicrositePageProps {
   slug: string;
@@ -144,7 +145,18 @@ export function PartnerMicrositePage({ slug, onNavigate }: PartnerMicrositePageP
                 <div className="flex flex-col gap-3 divide-y divide-outline">
                   <div className="flex flex-col gap-1">
                     <span className="font-headline text-label-sm text-ink-muted">Alamat Resmi</span>
-                    <span className="font-body text-body-md text-on-surface">{partner.address}</span>
+                    {partner.status === 'AKTIF' ? (
+                      <a
+                        href={buildGoogleMapsLinks(partner.address, partner.id === '01').mapsUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-body text-body-md text-on-surface hover:text-primary-ink hover:underline underline-offset-4 transition-colors"
+                      >
+                        {partner.address}
+                      </a>
+                    ) : (
+                      <span className="font-body text-body-md text-on-surface">{partner.address}</span>
+                    )}
                   </div>
                   <div className="pt-3 flex flex-col gap-1">
                     <span className="font-headline text-label-sm text-ink-muted">Penanggung Jawab</span>
@@ -157,6 +169,16 @@ export function PartnerMicrositePage({ slug, onNavigate }: PartnerMicrositePageP
                       {partner.secondaryPhone ? `, ${partner.secondaryPhone}` : ''}
                     </span>
                   </div>
+                  {partner.status === 'AKTIF' && (
+                    <div className="pt-3">
+                      <SatelliteMapCard
+                        title={partner.displayName}
+                        address={partner.address}
+                        isHeadquarters={partner.id === '01'}
+                        heightClassName="h-36"
+                      />
+                    </div>
+                  )}
                 </div>
               </div>
             </div>

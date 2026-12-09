@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from 'motion/react';
 import { useKibarnesia } from '../context/KibarnesiaContext';
 import { OFFICIAL_CHANNELS, buildSmartWaUrl } from '../data/kibarnesiaData';
 import { SWISS_EASE } from './MotionPrimitives';
+import { SatelliteMapCard } from './SatelliteMapCard';
 
 export type NavRoute =
   | '/'
@@ -344,12 +345,24 @@ export function SiteLayout({ currentPath, onNavigate, onOpenCommand, children }:
       {/* Editorial Footer */}
       <footer className="bg-surface text-on-surface border-t border-outline transition-colors duration-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-gutter-lg lg:px-page-margin py-10 lg:py-16">
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-10 lg:pb-12 border-b border-outline">
-            <div className="md:col-span-5 flex flex-col gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl pb-10 lg:pb-12 border-b border-outline items-start">
+            <div className="md:col-span-6 lg:col-span-4 flex flex-col gap-4">
               <span className="font-headline text-headline-md text-on-surface">Kibarnesia Holding Company</span>
-              <p className="font-body text-body-md text-ink-secondary max-w-sm text-pretty">
-                {OFFICIAL_CHANNELS.address}
-              </p>
+              <a
+                href={OFFICIAL_CHANNELS.googleMapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Lihat lokasi Kibarnesia di Google Maps"
+                className="group inline-flex items-start gap-2 font-body text-body-md text-ink-secondary hover:text-primary-ink max-w-sm text-pretty transition-colors"
+              >
+                <span
+                  className="material-symbols-outlined text-[18px] text-primary-ink shrink-0 mt-0.5"
+                  aria-hidden="true"
+                >
+                  location_on
+                </span>
+                <span className="group-hover:underline underline-offset-4">{OFFICIAL_CHANNELS.address}</span>
+              </a>
               <div className="flex flex-col gap-2 pt-1">
                 <div className="flex flex-wrap items-center gap-2.5">
                   <span className="font-headline text-label-sm text-primary-ink">Hubungi Kami</span>
@@ -377,7 +390,7 @@ export function SiteLayout({ currentPath, onNavigate, onOpenCommand, children }:
               </div>
             </div>
 
-            <div className="md:col-span-3 flex flex-col gap-3">
+            <div className="md:col-span-3 lg:col-span-2 flex flex-col gap-3">
               <span className="font-headline text-label-sm text-ink-muted">Pilar Bisnis</span>
               <ul className="flex flex-col gap-2 font-body text-body-md text-ink-secondary">
                 <li>
@@ -403,7 +416,7 @@ export function SiteLayout({ currentPath, onNavigate, onOpenCommand, children }:
               </ul>
             </div>
 
-            <div className="md:col-span-4 flex flex-col gap-3">
+            <div className="md:col-span-3 lg:col-span-2 flex flex-col gap-3">
               <span className="font-headline text-label-sm text-ink-muted">Layanan</span>
               <ul className="flex flex-col gap-2 font-body text-body-md text-ink-secondary">
                 <li>
@@ -452,6 +465,16 @@ export function SiteLayout({ currentPath, onNavigate, onOpenCommand, children }:
                   </a>
                 </li>
               </ul>
+            </div>
+
+            <div className="md:col-span-12 lg:col-span-4 flex flex-col gap-2.5">
+              <span className="font-headline text-label-sm text-ink-muted">Lokasi Kantor Pusat</span>
+              <SatelliteMapCard
+                title="Kibarnesia Pontianak HQ"
+                address={OFFICIAL_CHANNELS.address}
+                isHeadquarters
+                heightClassName="h-44"
+              />
             </div>
           </div>
 
